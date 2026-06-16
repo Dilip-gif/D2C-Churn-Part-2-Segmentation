@@ -1,0 +1,2401 @@
+customer_id,segment_name,RFM_Group,ticket_count_90d,last_visit_days_ago
+CUST00001,Dormant / Lost,243,0,20
+CUST00002,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST00003,Dormant / Lost,111,0,26
+CUST00004,Discount-Sensitive / Needs Nurturing,112,0,14
+CUST00005,Champions,333,0,9
+CUST00006,At-Risk (High Friction),334,2,1
+CUST00007,Discount-Sensitive / Needs Nurturing,411,0,12
+CUST00008,Champions,333,0,16
+CUST00009,Discount-Sensitive / Needs Nurturing,311,0,6
+CUST00010,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00011,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST00012,Discount-Sensitive / Needs Nurturing,323,0,5
+CUST00013,Discount-Sensitive / Needs Nurturing,322,0,21
+CUST00014,Champions,344,0,17
+CUST00015,Champions,334,0,11
+CUST00016,Dormant / Lost,111,0,32
+CUST00017,Dormant / Lost,122,0,47
+CUST00018,Dormant / Lost,211,0,37
+CUST00019,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00020,Dormant / Lost,124,0,60
+CUST00021,At-Risk (High Friction),222,1,18
+CUST00022,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00023,Discount-Sensitive / Needs Nurturing,411,0,7
+CUST00024,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00025,Dormant / Lost,144,0,29
+CUST00026,At-Risk (High Friction),223,1,26
+CUST00027,At-Risk (High Friction),213,1,18
+CUST00028,Dormant / Lost,222,0,19
+CUST00029,Champions,444,0,0
+CUST00030,At-Risk (High Friction),443,2,3
+CUST00031,Discount-Sensitive / Needs Nurturing,311,0,9
+CUST00032,Discount-Sensitive / Needs Nurturing,322,0,13
+CUST00033,At-Risk (High Friction),433,1,7
+CUST00034,At-Risk (High Friction),343,1,0
+CUST00035,Dormant / Lost,222,0,25
+CUST00036,At-Risk (High Friction),332,1,14
+CUST00037,Dormant / Lost,211,0,28
+CUST00038,At-Risk (High Friction),333,1,14
+CUST00039,Discount-Sensitive / Needs Nurturing,422,0,4
+CUST00040,Dormant / Lost,111,0,42
+CUST00041,Loyal Customers,332,0,22
+CUST00042,At-Risk (High Friction),244,2,14
+CUST00043,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00044,Discount-Sensitive / Needs Nurturing,223,0,10
+CUST00045,Discount-Sensitive / Needs Nurturing,211,0,10
+CUST00046,Dormant / Lost,211,0,29
+CUST00047,Dormant / Lost,111,0,36
+CUST00048,Champions,333,0,12
+CUST00049,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00050,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00051,Dormant / Lost,134,0,35
+CUST00052,Discount-Sensitive / Needs Nurturing,323,0,8
+CUST00053,At-Risk (High Friction),434,1,5
+CUST00054,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00055,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00056,At-Risk (High Friction),433,1,0
+CUST00057,Dormant / Lost,123,0,29
+CUST00058,Champions,333,0,6
+CUST00059,Discount-Sensitive / Needs Nurturing,423,0,2
+CUST00060,Dormant / Lost,111,0,20
+CUST00061,At-Risk (High Friction),432,1,15
+CUST00062,Champions,433,0,0
+CUST00063,Dormant / Lost,111,0,24
+CUST00064,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00065,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00066,Dormant / Lost,134,0,60
+CUST00067,At-Risk (High Friction),322,1,5
+CUST00068,Dormant / Lost,123,0,60
+CUST00069,Discount-Sensitive / Needs Nurturing,321,0,0
+CUST00070,Discount-Sensitive / Needs Nurturing,311,0,18
+CUST00071,At-Risk (High Friction),313,1,12
+CUST00072,Dormant / Lost,233,0,26
+CUST00073,Champions,434,0,0
+CUST00074,At-Risk (High Friction),433,1,22
+CUST00075,Champions,444,0,13
+CUST00076,Discount-Sensitive / Needs Nurturing,422,0,8
+CUST00077,Dormant / Lost,211,0,20
+CUST00078,Dormant / Lost,111,0,38
+CUST00079,Dormant / Lost,111,0,31
+CUST00080,Discount-Sensitive / Needs Nurturing,323,0,3
+CUST00081,Champions,444,0,0
+CUST00082,Dormant / Lost,122,0,44
+CUST00083,Dormant / Lost,221,1,17
+CUST00084,Dormant / Lost,112,0,34
+CUST00085,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00086,At-Risk (High Friction),433,1,0
+CUST00087,Discount-Sensitive / Needs Nurturing,311,0,15
+CUST00088,Dormant / Lost,244,0,18
+CUST00089,Dormant / Lost,123,0,31
+CUST00090,Dormant / Lost,232,0,36
+CUST00091,Loyal Customers,234,0,11
+CUST00092,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST00093,Dormant / Lost,211,0,21
+CUST00094,Dormant / Lost,133,0,60
+CUST00095,Discount-Sensitive / Needs Nurturing,311,1,7
+CUST00096,Discount-Sensitive / Needs Nurturing,322,0,15
+CUST00097,Champions,444,0,0
+CUST00098,Dormant / Lost,122,0,49
+CUST00099,Dormant / Lost,133,0,27
+CUST00100,Dormant / Lost,211,0,29
+CUST00101,Dormant / Lost,233,0,27
+CUST00102,Discount-Sensitive / Needs Nurturing,211,0,7
+CUST00103,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00104,Dormant / Lost,212,0,27
+CUST00105,Discount-Sensitive / Needs Nurturing,313,0,3
+CUST00106,Champions,344,0,21
+CUST00107,Discount-Sensitive / Needs Nurturing,423,0,10
+CUST00108,At-Risk (High Friction),312,1,11
+CUST00109,Dormant / Lost,234,0,16
+CUST00110,At-Risk (High Friction),344,2,8
+CUST00111,Dormant / Lost,112,0,33
+CUST00112,Champions,444,0,0
+CUST00113,Discount-Sensitive / Needs Nurturing,322,0,2
+CUST00114,Dormant / Lost,144,0,41
+CUST00115,Dormant / Lost,111,0,23
+CUST00116,Dormant / Lost,144,0,26
+CUST00117,Dormant / Lost,233,0,27
+CUST00118,Discount-Sensitive / Needs Nurturing,311,0,1
+CUST00119,At-Risk (High Friction),223,1,1
+CUST00120,Discount-Sensitive / Needs Nurturing,311,0,5
+CUST00121,Discount-Sensitive / Needs Nurturing,323,0,2
+CUST00122,Dormant / Lost,223,0,30
+CUST00123,Dormant / Lost,243,0,23
+CUST00124,Dormant / Lost,133,0,43
+CUST00125,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00126,Discount-Sensitive / Needs Nurturing,322,0,3
+CUST00127,Discount-Sensitive / Needs Nurturing,421,0,15
+CUST00128,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00129,At-Risk (High Friction),223,1,2
+CUST00130,Discount-Sensitive / Needs Nurturing,212,0,12
+CUST00131,Loyal Customers,244,0,14
+CUST00132,Dormant / Lost,234,0,24
+CUST00133,Champions,344,0,12
+CUST00134,Champions,334,0,4
+CUST00135,Dormant / Lost,133,0,60
+CUST00136,Dormant / Lost,211,0,15
+CUST00137,Dormant / Lost,122,0,31
+CUST00138,Discount-Sensitive / Needs Nurturing,311,0,24
+CUST00139,At-Risk (High Friction),322,2,10
+CUST00140,At-Risk (High Friction),434,1,12
+CUST00141,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00142,Dormant / Lost,132,0,41
+CUST00143,Champions,344,0,9
+CUST00144,At-Risk (High Friction),244,1,17
+CUST00145,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00146,Dormant / Lost,234,0,30
+CUST00147,Dormant / Lost,223,0,29
+CUST00148,Champions,433,0,8
+CUST00149,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00150,Discount-Sensitive / Needs Nurturing,322,0,7
+CUST00151,Champions,344,0,4
+CUST00152,At-Risk (High Friction),344,3,7
+CUST00153,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00154,Champions,444,0,2
+CUST00155,Discount-Sensitive / Needs Nurturing,423,0,11
+CUST00156,At-Risk (High Friction),324,1,0
+CUST00157,Champions,433,0,5
+CUST00158,Dormant / Lost,111,0,32
+CUST00159,Dormant / Lost,124,0,60
+CUST00160,Dormant / Lost,122,0,37
+CUST00161,Champions,434,0,0
+CUST00162,Dormant / Lost,222,0,28
+CUST00163,Dormant / Lost,211,0,19
+CUST00164,Dormant / Lost,134,0,57
+CUST00165,Dormant / Lost,222,0,15
+CUST00166,At-Risk (High Friction),412,1,7
+CUST00167,Dormant / Lost,111,0,31
+CUST00168,Dormant / Lost,234,0,29
+CUST00169,Dormant / Lost,112,0,45
+CUST00170,Champions,444,0,0
+CUST00171,Discount-Sensitive / Needs Nurturing,412,0,3
+CUST00172,At-Risk (High Friction),444,1,0
+CUST00173,Loyal Customers,232,0,2
+CUST00174,Dormant / Lost,243,0,24
+CUST00175,Champions,334,0,14
+CUST00176,Discount-Sensitive / Needs Nurturing,324,0,17
+CUST00177,Dormant / Lost,222,0,28
+CUST00178,At-Risk (High Friction),444,2,0
+CUST00179,At-Risk (High Friction),322,2,21
+CUST00180,Dormant / Lost,222,0,18
+CUST00181,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00182,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00183,Dormant / Lost,123,0,26
+CUST00184,Champions,434,0,6
+CUST00185,Dormant / Lost,244,0,27
+CUST00186,Discount-Sensitive / Needs Nurturing,311,1,5
+CUST00187,Dormant / Lost,122,0,17
+CUST00188,At-Risk (High Friction),344,1,5
+CUST00189,Dormant / Lost,144,0,27
+CUST00190,Discount-Sensitive / Needs Nurturing,411,1,5
+CUST00191,Discount-Sensitive / Needs Nurturing,311,0,11
+CUST00192,Discount-Sensitive / Needs Nurturing,323,0,30
+CUST00193,Dormant / Lost,111,0,30
+CUST00194,At-Risk (High Friction),234,1,3
+CUST00195,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00196,At-Risk (High Friction),422,1,12
+CUST00197,At-Risk (High Friction),444,1,10
+CUST00198,Champions,344,0,6
+CUST00199,At-Risk (High Friction),433,1,0
+CUST00200,Champions,444,0,2
+CUST00201,At-Risk (High Friction),244,1,12
+CUST00202,Dormant / Lost,112,0,40
+CUST00203,Dormant / Lost,221,0,28
+CUST00204,Champions,333,0,4
+CUST00205,Champions,333,0,0
+CUST00206,Dormant / Lost,244,0,38
+CUST00207,Discount-Sensitive / Needs Nurturing,411,0,7
+CUST00208,At-Risk (High Friction),244,1,24
+CUST00209,Dormant / Lost,133,0,46
+CUST00210,Dormant / Lost,222,0,38
+CUST00211,Loyal Customers,234,0,9
+CUST00212,Dormant / Lost,123,0,45
+CUST00213,At-Risk (High Friction),222,1,15
+CUST00214,Discount-Sensitive / Needs Nurturing,312,0,14
+CUST00215,Discount-Sensitive / Needs Nurturing,322,0,15
+CUST00216,At-Risk (High Friction),312,1,16
+CUST00217,Discount-Sensitive / Needs Nurturing,222,0,13
+CUST00218,Discount-Sensitive / Needs Nurturing,422,0,5
+CUST00219,Dormant / Lost,143,0,30
+CUST00220,At-Risk (High Friction),422,1,10
+CUST00221,Discount-Sensitive / Needs Nurturing,421,0,2
+CUST00222,Dormant / Lost,122,0,22
+CUST00223,Dormant / Lost,211,0,20
+CUST00224,Discount-Sensitive / Needs Nurturing,222,0,13
+CUST00225,Dormant / Lost,223,0,19
+CUST00226,At-Risk (High Friction),323,1,34
+CUST00227,Dormant / Lost,144,0,29
+CUST00228,Loyal Customers,244,0,11
+CUST00229,Loyal Customers,233,0,8
+CUST00230,Champions,344,0,14
+CUST00231,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00232,Discount-Sensitive / Needs Nurturing,311,0,1
+CUST00233,Dormant / Lost,122,0,60
+CUST00234,Champions,433,0,0
+CUST00235,Dormant / Lost,233,0,29
+CUST00236,Discount-Sensitive / Needs Nurturing,311,1,8
+CUST00237,Champions,434,0,0
+CUST00238,At-Risk (High Friction),223,1,8
+CUST00239,Dormant / Lost,111,0,60
+CUST00240,At-Risk (High Friction),323,1,16
+CUST00241,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00242,Loyal Customers,244,0,5
+CUST00243,At-Risk (High Friction),233,1,22
+CUST00244,Dormant / Lost,123,0,23
+CUST00245,Dormant / Lost,222,0,16
+CUST00246,At-Risk (High Friction),322,1,13
+CUST00247,Champions,344,0,14
+CUST00248,Dormant / Lost,244,0,15
+CUST00249,Dormant / Lost,122,0,31
+CUST00250,Discount-Sensitive / Needs Nurturing,311,0,2
+CUST00251,At-Risk (High Friction),312,1,9
+CUST00252,Dormant / Lost,144,0,23
+CUST00253,Dormant / Lost,122,0,34
+CUST00254,Dormant / Lost,133,0,26
+CUST00255,At-Risk (High Friction),444,1,19
+CUST00256,Dormant / Lost,122,0,34
+CUST00257,Discount-Sensitive / Needs Nurturing,322,0,19
+CUST00258,Champions,344,0,7
+CUST00259,Dormant / Lost,112,0,31
+CUST00260,Discount-Sensitive / Needs Nurturing,422,0,7
+CUST00261,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00262,Discount-Sensitive / Needs Nurturing,422,0,9
+CUST00263,At-Risk (High Friction),444,2,11
+CUST00264,Discount-Sensitive / Needs Nurturing,321,1,0
+CUST00265,Dormant / Lost,211,0,28
+CUST00266,Dormant / Lost,134,0,22
+CUST00267,At-Risk (High Friction),334,1,11
+CUST00268,At-Risk (High Friction),423,1,8
+CUST00269,Discount-Sensitive / Needs Nurturing,323,0,10
+CUST00270,Discount-Sensitive / Needs Nurturing,222,0,7
+CUST00271,Champions,334,0,0
+CUST00272,Champions,444,0,1
+CUST00273,Champions,444,0,1
+CUST00274,Discount-Sensitive / Needs Nurturing,211,0,2
+CUST00275,Dormant / Lost,144,0,51
+CUST00276,Champions,344,0,14
+CUST00277,Discount-Sensitive / Needs Nurturing,422,0,12
+CUST00278,At-Risk (High Friction),233,1,22
+CUST00279,Champions,444,0,0
+CUST00280,Champions,444,0,4
+CUST00281,Discount-Sensitive / Needs Nurturing,322,0,9
+CUST00282,Dormant / Lost,121,0,60
+CUST00283,At-Risk (High Friction),444,1,6
+CUST00284,Dormant / Lost,121,0,60
+CUST00285,Champions,433,0,16
+CUST00286,Dormant / Lost,123,0,60
+CUST00287,Dormant / Lost,244,0,15
+CUST00288,Dormant / Lost,222,0,20
+CUST00289,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST00290,Discount-Sensitive / Needs Nurturing,411,1,1
+CUST00291,At-Risk (High Friction),344,1,23
+CUST00292,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST00293,Dormant / Lost,122,0,59
+CUST00294,Dormant / Lost,212,0,35
+CUST00295,Discount-Sensitive / Needs Nurturing,422,0,5
+CUST00296,Dormant / Lost,132,0,30
+CUST00297,Dormant / Lost,112,0,30
+CUST00298,Dormant / Lost,112,0,50
+CUST00299,Dormant / Lost,133,0,60
+CUST00300,Champions,433,0,1
+CUST00301,At-Risk (High Friction),444,1,13
+CUST00302,Dormant / Lost,133,0,27
+CUST00303,Champions,334,0,12
+CUST00304,Discount-Sensitive / Needs Nurturing,223,0,5
+CUST00305,Dormant / Lost,111,0,33
+CUST00306,At-Risk (High Friction),434,1,0
+CUST00307,At-Risk (High Friction),323,1,13
+CUST00308,Discount-Sensitive / Needs Nurturing,322,0,27
+CUST00309,Discount-Sensitive / Needs Nurturing,423,0,12
+CUST00310,Discount-Sensitive / Needs Nurturing,411,1,8
+CUST00311,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST00312,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST00313,Dormant / Lost,111,0,37
+CUST00314,Discount-Sensitive / Needs Nurturing,411,0,14
+CUST00315,Champions,444,0,0
+CUST00316,Dormant / Lost,222,0,30
+CUST00317,Dormant / Lost,212,0,25
+CUST00318,Champions,334,0,8
+CUST00319,Dormant / Lost,143,0,29
+CUST00320,Champions,444,0,19
+CUST00321,Dormant / Lost,243,0,20
+CUST00322,Champions,433,0,2
+CUST00323,Champions,444,0,9
+CUST00324,Dormant / Lost,134,0,60
+CUST00325,Discount-Sensitive / Needs Nurturing,323,0,7
+CUST00326,Dormant / Lost,222,0,26
+CUST00327,Discount-Sensitive / Needs Nurturing,422,0,14
+CUST00328,Dormant / Lost,111,0,60
+CUST00329,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00330,At-Risk (High Friction),222,1,12
+CUST00331,Dormant / Lost,133,0,27
+CUST00332,At-Risk (High Friction),423,2,6
+CUST00333,Dormant / Lost,211,0,21
+CUST00334,At-Risk (High Friction),223,1,29
+CUST00335,Dormant / Lost,123,0,22
+CUST00336,Loyal Customers,332,0,2
+CUST00337,At-Risk (High Friction),422,1,9
+CUST00338,Discount-Sensitive / Needs Nurturing,411,1,8
+CUST00339,Loyal Customers,233,0,12
+CUST00340,Champions,344,0,10
+CUST00341,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00342,At-Risk (High Friction),423,1,4
+CUST00343,Dormant / Lost,233,0,20
+CUST00344,Dormant / Lost,134,0,41
+CUST00345,Champions,434,0,0
+CUST00346,Loyal Customers,244,0,7
+CUST00347,Dormant / Lost,133,0,45
+CUST00348,Discount-Sensitive / Needs Nurturing,423,0,4
+CUST00349,Dormant / Lost,234,0,18
+CUST00350,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00351,At-Risk (High Friction),444,1,1
+CUST00352,Discount-Sensitive / Needs Nurturing,312,0,16
+CUST00353,Dormant / Lost,232,0,27
+CUST00354,Champions,333,0,16
+CUST00355,Dormant / Lost,133,0,32
+CUST00356,Champions,433,0,7
+CUST00357,Discount-Sensitive / Needs Nurturing,311,1,2
+CUST00358,Discount-Sensitive / Needs Nurturing,222,0,1
+CUST00359,Champions,444,0,0
+CUST00360,Champions,444,0,0
+CUST00361,Dormant / Lost,111,0,20
+CUST00362,Champions,433,0,7
+CUST00363,Discount-Sensitive / Needs Nurturing,311,1,5
+CUST00364,Dormant / Lost,123,0,60
+CUST00365,Dormant / Lost,112,0,21
+CUST00366,Dormant / Lost,234,0,26
+CUST00367,Dormant / Lost,111,0,33
+CUST00368,Discount-Sensitive / Needs Nurturing,311,1,12
+CUST00369,Discount-Sensitive / Needs Nurturing,223,0,0
+CUST00370,Dormant / Lost,111,0,29
+CUST00371,Discount-Sensitive / Needs Nurturing,223,0,10
+CUST00372,Discount-Sensitive / Needs Nurturing,311,1,18
+CUST00373,Dormant / Lost,222,0,20
+CUST00374,Dormant / Lost,121,0,44
+CUST00375,At-Risk (High Friction),244,1,17
+CUST00376,Champions,344,0,12
+CUST00377,Dormant / Lost,233,0,16
+CUST00378,Discount-Sensitive / Needs Nurturing,212,0,1
+CUST00379,Discount-Sensitive / Needs Nurturing,222,0,4
+CUST00380,Champions,343,0,0
+CUST00381,Dormant / Lost,111,0,32
+CUST00382,Discount-Sensitive / Needs Nurturing,321,0,7
+CUST00383,At-Risk (High Friction),444,1,1
+CUST00384,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00385,Champions,344,0,25
+CUST00386,Champions,444,0,1
+CUST00387,Discount-Sensitive / Needs Nurturing,311,0,2
+CUST00388,Champions,333,0,0
+CUST00389,At-Risk (High Friction),444,1,14
+CUST00390,At-Risk (High Friction),322,1,5
+CUST00391,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00392,Dormant / Lost,144,0,34
+CUST00393,At-Risk (High Friction),423,1,18
+CUST00394,Discount-Sensitive / Needs Nurturing,411,1,4
+CUST00395,Discount-Sensitive / Needs Nurturing,322,0,13
+CUST00396,At-Risk (High Friction),433,1,0
+CUST00397,At-Risk (High Friction),244,1,22
+CUST00398,At-Risk (High Friction),433,1,0
+CUST00399,Dormant / Lost,133,0,45
+CUST00400,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST00401,Discount-Sensitive / Needs Nurturing,311,1,12
+CUST00402,Dormant / Lost,122,0,27
+CUST00403,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00404,Dormant / Lost,144,0,31
+CUST00405,Discount-Sensitive / Needs Nurturing,411,1,5
+CUST00406,At-Risk (High Friction),422,1,5
+CUST00407,Discount-Sensitive / Needs Nurturing,412,0,11
+CUST00408,Champions,344,0,0
+CUST00409,At-Risk (High Friction),344,1,4
+CUST00410,At-Risk (High Friction),422,1,0
+CUST00411,Dormant / Lost,112,0,54
+CUST00412,Dormant / Lost,112,0,60
+CUST00413,At-Risk (High Friction),322,1,0
+CUST00414,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00415,Discount-Sensitive / Needs Nurturing,223,0,11
+CUST00416,At-Risk (High Friction),322,1,11
+CUST00417,Dormant / Lost,133,0,28
+CUST00418,At-Risk (High Friction),422,1,0
+CUST00419,Dormant / Lost,222,0,30
+CUST00420,Champions,434,0,0
+CUST00421,Champions,444,0,0
+CUST00422,Dormant / Lost,222,0,26
+CUST00423,Dormant / Lost,123,0,39
+CUST00424,Dormant / Lost,222,0,33
+CUST00425,Dormant / Lost,222,0,25
+CUST00426,Dormant / Lost,222,0,18
+CUST00427,Discount-Sensitive / Needs Nurturing,421,1,6
+CUST00428,Loyal Customers,233,0,10
+CUST00429,Discount-Sensitive / Needs Nurturing,411,1,9
+CUST00430,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00431,Dormant / Lost,121,0,31
+CUST00432,Dormant / Lost,234,0,18
+CUST00433,At-Risk (High Friction),344,1,6
+CUST00434,Dormant / Lost,122,0,47
+CUST00435,Dormant / Lost,122,0,48
+CUST00436,Champions,333,0,23
+CUST00437,Dormant / Lost,111,0,33
+CUST00438,At-Risk (High Friction),323,2,22
+CUST00439,Dormant / Lost,222,0,18
+CUST00440,Discount-Sensitive / Needs Nurturing,311,1,8
+CUST00441,Dormant / Lost,111,0,33
+CUST00442,Dormant / Lost,244,0,22
+CUST00443,Dormant / Lost,122,0,54
+CUST00444,Dormant / Lost,111,0,51
+CUST00445,Discount-Sensitive / Needs Nurturing,312,0,5
+CUST00446,Discount-Sensitive / Needs Nurturing,311,0,3
+CUST00447,At-Risk (High Friction),343,2,18
+CUST00448,Dormant / Lost,134,0,18
+CUST00449,Dormant / Lost,121,0,60
+CUST00450,Discount-Sensitive / Needs Nurturing,311,0,2
+CUST00451,Champions,334,0,4
+CUST00452,Dormant / Lost,142,0,53
+CUST00453,At-Risk (High Friction),433,1,6
+CUST00454,At-Risk (High Friction),433,2,0
+CUST00455,Dormant / Lost,122,0,51
+CUST00456,Dormant / Lost,133,0,37
+CUST00457,Dormant / Lost,122,0,60
+CUST00458,Discount-Sensitive / Needs Nurturing,422,0,15
+CUST00459,Dormant / Lost,123,0,49
+CUST00460,At-Risk (High Friction),444,1,14
+CUST00461,Dormant / Lost,132,0,41
+CUST00462,Discount-Sensitive / Needs Nurturing,323,0,0
+CUST00463,Champions,334,0,3
+CUST00464,Dormant / Lost,244,0,20
+CUST00465,Dormant / Lost,112,0,34
+CUST00466,Champions,444,0,2
+CUST00467,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00468,Dormant / Lost,122,0,36
+CUST00469,Discount-Sensitive / Needs Nurturing,422,0,5
+CUST00470,Dormant / Lost,133,0,41
+CUST00471,Dormant / Lost,211,0,27
+CUST00472,Dormant / Lost,223,0,29
+CUST00473,Dormant / Lost,243,0,25
+CUST00474,Discount-Sensitive / Needs Nurturing,422,0,1
+CUST00475,Champions,344,0,6
+CUST00476,Dormant / Lost,144,0,24
+CUST00477,Champions,333,0,11
+CUST00478,Discount-Sensitive / Needs Nurturing,321,0,0
+CUST00479,Dormant / Lost,111,0,42
+CUST00480,Dormant / Lost,144,0,28
+CUST00481,Discount-Sensitive / Needs Nurturing,321,0,4
+CUST00482,Champions,333,0,19
+CUST00483,Loyal Customers,244,0,10
+CUST00484,At-Risk (High Friction),334,1,16
+CUST00485,Dormant / Lost,133,0,49
+CUST00486,Discount-Sensitive / Needs Nurturing,311,0,9
+CUST00487,At-Risk (High Friction),343,1,14
+CUST00488,Dormant / Lost,133,0,51
+CUST00489,Dormant / Lost,112,0,32
+CUST00490,Discount-Sensitive / Needs Nurturing,411,1,11
+CUST00491,Dormant / Lost,211,1,20
+CUST00492,Champions,344,0,16
+CUST00493,Dormant / Lost,222,0,21
+CUST00494,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00495,Discount-Sensitive / Needs Nurturing,322,0,0
+CUST00496,Discount-Sensitive / Needs Nurturing,312,0,10
+CUST00497,Dormant / Lost,112,0,32
+CUST00498,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00499,Discount-Sensitive / Needs Nurturing,423,0,9
+CUST00500,Discount-Sensitive / Needs Nurturing,323,0,12
+CUST00501,At-Risk (High Friction),433,1,5
+CUST00502,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00503,At-Risk (High Friction),344,2,7
+CUST00504,Discount-Sensitive / Needs Nurturing,412,0,4
+CUST00505,Dormant / Lost,212,0,32
+CUST00506,Champions,344,0,15
+CUST00507,Dormant / Lost,223,0,26
+CUST00508,Dormant / Lost,111,0,37
+CUST00509,Discount-Sensitive / Needs Nurturing,411,0,4
+CUST00510,Dormant / Lost,134,0,29
+CUST00511,At-Risk (High Friction),433,1,5
+CUST00512,At-Risk (High Friction),433,1,9
+CUST00513,At-Risk (High Friction),344,1,8
+CUST00514,Discount-Sensitive / Needs Nurturing,212,0,13
+CUST00515,Discount-Sensitive / Needs Nurturing,422,0,2
+CUST00516,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST00517,Champions,333,0,8
+CUST00518,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00519,Discount-Sensitive / Needs Nurturing,211,0,11
+CUST00520,Champions,433,0,0
+CUST00521,At-Risk (High Friction),344,1,8
+CUST00522,Dormant / Lost,112,0,60
+CUST00523,Discount-Sensitive / Needs Nurturing,323,0,12
+CUST00524,Champions,444,0,11
+CUST00525,Dormant / Lost,132,0,56
+CUST00526,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00527,Dormant / Lost,244,0,23
+CUST00528,Discount-Sensitive / Needs Nurturing,411,0,9
+CUST00529,At-Risk (High Friction),312,1,0
+CUST00530,Discount-Sensitive / Needs Nurturing,323,0,13
+CUST00531,Discount-Sensitive / Needs Nurturing,321,1,19
+CUST00532,Dormant / Lost,234,0,24
+CUST00533,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00534,Dormant / Lost,233,0,18
+CUST00535,Dormant / Lost,134,0,23
+CUST00536,Champions,334,0,1
+CUST00537,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00538,Loyal Customers,244,0,10
+CUST00539,Champions,344,0,11
+CUST00540,Champions,344,0,16
+CUST00541,Dormant / Lost,133,0,31
+CUST00542,Discount-Sensitive / Needs Nurturing,311,0,15
+CUST00543,Dormant / Lost,133,0,37
+CUST00544,Dormant / Lost,223,0,21
+CUST00545,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00546,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST00547,At-Risk (High Friction),312,1,10
+CUST00548,Dormant / Lost,111,0,24
+CUST00549,Dormant / Lost,122,0,31
+CUST00550,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST00551,Discount-Sensitive / Needs Nurturing,422,0,8
+CUST00552,Discount-Sensitive / Needs Nurturing,411,0,1
+CUST00553,Dormant / Lost,133,0,56
+CUST00554,Discount-Sensitive / Needs Nurturing,422,0,8
+CUST00555,At-Risk (High Friction),322,1,2
+CUST00556,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST00557,Champions,444,0,16
+CUST00558,Dormant / Lost,121,0,60
+CUST00559,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00560,Dormant / Lost,112,0,51
+CUST00561,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00562,Dormant / Lost,121,0,45
+CUST00563,Dormant / Lost,221,0,20
+CUST00564,Dormant / Lost,144,0,27
+CUST00565,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST00566,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST00567,Champions,444,0,0
+CUST00568,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST00569,Dormant / Lost,211,0,23
+CUST00570,Dormant / Lost,123,0,27
+CUST00571,Discount-Sensitive / Needs Nurturing,311,1,4
+CUST00572,Champions,343,0,24
+CUST00573,Dormant / Lost,233,0,25
+CUST00574,Champions,444,0,0
+CUST00575,Dormant / Lost,211,1,32
+CUST00576,Discount-Sensitive / Needs Nurturing,321,0,27
+CUST00577,Dormant / Lost,233,0,26
+CUST00578,Dormant / Lost,123,0,60
+CUST00579,Discount-Sensitive / Needs Nurturing,411,0,1
+CUST00580,Dormant / Lost,211,0,17
+CUST00581,Discount-Sensitive / Needs Nurturing,222,0,11
+CUST00582,Dormant / Lost,111,0,60
+CUST00583,Dormant / Lost,134,0,51
+CUST00584,Discount-Sensitive / Needs Nurturing,211,0,12
+CUST00585,Loyal Customers,244,0,9
+CUST00586,Dormant / Lost,232,0,22
+CUST00587,Discount-Sensitive / Needs Nurturing,411,0,7
+CUST00588,Discount-Sensitive / Needs Nurturing,211,0,0
+CUST00589,At-Risk (High Friction),234,1,0
+CUST00590,Dormant / Lost,124,0,25
+CUST00591,Discount-Sensitive / Needs Nurturing,222,0,11
+CUST00592,Discount-Sensitive / Needs Nurturing,422,0,1
+CUST00593,At-Risk (High Friction),334,1,19
+CUST00594,Dormant / Lost,211,0,16
+CUST00595,Champions,433,0,6
+CUST00596,At-Risk (High Friction),333,1,9
+CUST00597,At-Risk (High Friction),333,1,9
+CUST00598,Discount-Sensitive / Needs Nurturing,422,0,13
+CUST00599,Dormant / Lost,133,0,29
+CUST00600,Dormant / Lost,122,0,53
+CUST00601,Dormant / Lost,211,0,15
+CUST00602,Dormant / Lost,211,0,21
+CUST00603,At-Risk (High Friction),444,2,0
+CUST00604,Dormant / Lost,211,0,16
+CUST00605,Dormant / Lost,133,0,33
+CUST00606,Dormant / Lost,211,0,28
+CUST00607,Dormant / Lost,123,0,55
+CUST00608,At-Risk (High Friction),323,1,5
+CUST00609,Champions,434,0,0
+CUST00610,At-Risk (High Friction),434,1,7
+CUST00611,Dormant / Lost,133,0,60
+CUST00612,Discount-Sensitive / Needs Nurturing,323,0,1
+CUST00613,At-Risk (High Friction),444,2,7
+CUST00614,Dormant / Lost,111,0,38
+CUST00615,Discount-Sensitive / Needs Nurturing,311,1,6
+CUST00616,At-Risk (High Friction),333,1,16
+CUST00617,Champions,444,0,7
+CUST00618,Discount-Sensitive / Needs Nurturing,222,0,2
+CUST00619,Champions,433,0,12
+CUST00620,Dormant / Lost,211,1,30
+CUST00621,Discount-Sensitive / Needs Nurturing,211,0,14
+CUST00622,Dormant / Lost,122,0,41
+CUST00623,Dormant / Lost,232,0,15
+CUST00624,Dormant / Lost,111,0,60
+CUST00625,Champions,333,0,0
+CUST00626,At-Risk (High Friction),422,1,0
+CUST00627,Dormant / Lost,223,0,17
+CUST00628,At-Risk (High Friction),322,1,15
+CUST00629,Discount-Sensitive / Needs Nurturing,311,0,3
+CUST00630,Discount-Sensitive / Needs Nurturing,223,0,13
+CUST00631,Loyal Customers,244,0,5
+CUST00632,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST00633,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST00634,Dormant / Lost,232,0,32
+CUST00635,Discount-Sensitive / Needs Nurturing,112,0,13
+CUST00636,Dormant / Lost,223,0,24
+CUST00637,Champions,334,0,15
+CUST00638,Dormant / Lost,143,0,44
+CUST00639,Dormant / Lost,123,0,58
+CUST00640,Dormant / Lost,111,0,25
+CUST00641,Champions,344,0,0
+CUST00642,Discount-Sensitive / Needs Nurturing,422,0,12
+CUST00643,Dormant / Lost,112,0,33
+CUST00644,Dormant / Lost,244,0,25
+CUST00645,Dormant / Lost,123,0,47
+CUST00646,Dormant / Lost,244,0,20
+CUST00647,Discount-Sensitive / Needs Nurturing,311,1,9
+CUST00648,Discount-Sensitive / Needs Nurturing,312,0,16
+CUST00649,Dormant / Lost,243,0,16
+CUST00650,Discount-Sensitive / Needs Nurturing,323,0,5
+CUST00651,Champions,344,0,5
+CUST00652,Loyal Customers,234,0,13
+CUST00653,Discount-Sensitive / Needs Nurturing,323,0,11
+CUST00654,At-Risk (High Friction),444,2,0
+CUST00655,Dormant / Lost,244,0,15
+CUST00656,Loyal Customers,233,0,6
+CUST00657,At-Risk (High Friction),332,1,8
+CUST00658,Dormant / Lost,123,0,29
+CUST00659,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00660,Discount-Sensitive / Needs Nurturing,311,0,8
+CUST00661,Dormant / Lost,122,0,33
+CUST00662,Dormant / Lost,211,0,28
+CUST00663,Champions,344,0,26
+CUST00664,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00665,At-Risk (High Friction),344,1,3
+CUST00666,Discount-Sensitive / Needs Nurturing,411,1,10
+CUST00667,Champions,434,0,9
+CUST00668,Discount-Sensitive / Needs Nurturing,321,0,10
+CUST00669,Discount-Sensitive / Needs Nurturing,323,0,0
+CUST00670,Dormant / Lost,134,0,52
+CUST00671,Champions,444,0,7
+CUST00672,Dormant / Lost,111,0,18
+CUST00673,Dormant / Lost,212,0,28
+CUST00674,Champions,344,0,12
+CUST00675,Dormant / Lost,134,0,35
+CUST00676,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST00677,Discount-Sensitive / Needs Nurturing,411,0,13
+CUST00678,Dormant / Lost,122,0,26
+CUST00679,Dormant / Lost,244,0,18
+CUST00680,Dormant / Lost,112,0,41
+CUST00681,Dormant / Lost,112,0,35
+CUST00682,At-Risk (High Friction),412,1,7
+CUST00683,At-Risk (High Friction),423,1,0
+CUST00684,Loyal Customers,133,0,2
+CUST00685,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00686,Dormant / Lost,222,0,20
+CUST00687,Dormant / Lost,234,0,34
+CUST00688,At-Risk (High Friction),433,1,0
+CUST00689,Dormant / Lost,234,0,19
+CUST00690,Champions,434,0,10
+CUST00691,Discount-Sensitive / Needs Nurturing,323,0,18
+CUST00692,Discount-Sensitive / Needs Nurturing,322,0,16
+CUST00693,Loyal Customers,134,0,5
+CUST00694,Discount-Sensitive / Needs Nurturing,211,0,12
+CUST00695,Dormant / Lost,111,0,48
+CUST00696,Champions,334,0,8
+CUST00697,Dormant / Lost,134,0,47
+CUST00698,At-Risk (High Friction),444,2,16
+CUST00699,Champions,333,0,20
+CUST00700,Champions,334,0,22
+CUST00701,Dormant / Lost,234,0,26
+CUST00702,At-Risk (High Friction),244,1,16
+CUST00703,Dormant / Lost,211,0,27
+CUST00704,Champions,433,0,0
+CUST00705,Discount-Sensitive / Needs Nurturing,411,1,5
+CUST00706,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00707,Dormant / Lost,123,0,19
+CUST00708,At-Risk (High Friction),344,1,5
+CUST00709,Dormant / Lost,212,0,17
+CUST00710,Champions,444,0,0
+CUST00711,At-Risk (High Friction),444,1,13
+CUST00712,Loyal Customers,432,0,0
+CUST00713,At-Risk (High Friction),444,2,0
+CUST00714,At-Risk (High Friction),343,1,0
+CUST00715,Discount-Sensitive / Needs Nurturing,422,0,14
+CUST00716,At-Risk (High Friction),443,1,0
+CUST00717,Discount-Sensitive / Needs Nurturing,411,0,7
+CUST00718,Dormant / Lost,221,0,35
+CUST00719,Dormant / Lost,133,0,38
+CUST00720,Dormant / Lost,133,0,53
+CUST00721,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00722,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST00723,Dormant / Lost,211,0,21
+CUST00724,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00725,Dormant / Lost,123,0,37
+CUST00726,Dormant / Lost,244,0,19
+CUST00727,Champions,434,0,7
+CUST00728,Discount-Sensitive / Needs Nurturing,311,1,17
+CUST00729,Dormant / Lost,112,0,42
+CUST00730,Dormant / Lost,122,0,43
+CUST00731,Dormant / Lost,122,0,18
+CUST00732,Discount-Sensitive / Needs Nurturing,411,1,4
+CUST00733,Discount-Sensitive / Needs Nurturing,322,0,8
+CUST00734,Dormant / Lost,244,0,30
+CUST00735,Loyal Customers,432,0,0
+CUST00736,Discount-Sensitive / Needs Nurturing,322,0,15
+CUST00737,Discount-Sensitive / Needs Nurturing,411,0,4
+CUST00738,Dormant / Lost,211,1,25
+CUST00739,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00740,Dormant / Lost,144,0,59
+CUST00741,Dormant / Lost,122,0,52
+CUST00742,Discount-Sensitive / Needs Nurturing,322,0,8
+CUST00743,Champions,443,0,18
+CUST00744,Discount-Sensitive / Needs Nurturing,322,0,25
+CUST00745,Discount-Sensitive / Needs Nurturing,412,0,4
+CUST00746,Dormant / Lost,122,0,17
+CUST00747,At-Risk (High Friction),412,1,7
+CUST00748,Champions,344,0,0
+CUST00749,Discount-Sensitive / Needs Nurturing,422,0,11
+CUST00750,Discount-Sensitive / Needs Nurturing,323,0,4
+CUST00751,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00752,Dormant / Lost,222,0,33
+CUST00753,Dormant / Lost,112,0,40
+CUST00754,Discount-Sensitive / Needs Nurturing,324,0,4
+CUST00755,Dormant / Lost,122,0,45
+CUST00756,Dormant / Lost,223,0,17
+CUST00757,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00758,Dormant / Lost,244,0,19
+CUST00759,Discount-Sensitive / Needs Nurturing,322,0,21
+CUST00760,Dormant / Lost,122,0,37
+CUST00761,Dormant / Lost,122,0,41
+CUST00762,Discount-Sensitive / Needs Nurturing,323,0,25
+CUST00763,Dormant / Lost,134,0,47
+CUST00764,Champions,433,0,1
+CUST00765,Discount-Sensitive / Needs Nurturing,223,0,12
+CUST00766,Dormant / Lost,122,0,46
+CUST00767,At-Risk (High Friction),243,1,18
+CUST00768,At-Risk (High Friction),423,1,7
+CUST00769,Champions,443,0,0
+CUST00770,At-Risk (High Friction),323,1,0
+CUST00771,Discount-Sensitive / Needs Nurturing,211,1,0
+CUST00772,Dormant / Lost,123,0,27
+CUST00773,Discount-Sensitive / Needs Nurturing,223,0,3
+CUST00774,Dormant / Lost,222,0,28
+CUST00775,Discount-Sensitive / Needs Nurturing,412,0,10
+CUST00776,Dormant / Lost,133,0,35
+CUST00777,Discount-Sensitive / Needs Nurturing,411,0,1
+CUST00778,Dormant / Lost,133,0,57
+CUST00779,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00780,At-Risk (High Friction),333,2,9
+CUST00781,Discount-Sensitive / Needs Nurturing,311,0,14
+CUST00782,Dormant / Lost,111,0,41
+CUST00783,Dormant / Lost,144,0,49
+CUST00784,Champions,343,0,0
+CUST00785,Champions,443,0,15
+CUST00786,Dormant / Lost,144,0,28
+CUST00787,Champions,344,0,7
+CUST00788,Discount-Sensitive / Needs Nurturing,312,0,11
+CUST00789,Discount-Sensitive / Needs Nurturing,322,0,0
+CUST00790,Dormant / Lost,211,1,20
+CUST00791,Dormant / Lost,112,0,46
+CUST00792,Dormant / Lost,143,0,39
+CUST00793,Discount-Sensitive / Needs Nurturing,223,0,4
+CUST00794,Dormant / Lost,143,0,39
+CUST00795,Dormant / Lost,134,0,30
+CUST00796,Dormant / Lost,124,0,19
+CUST00797,Champions,443,0,9
+CUST00798,Champions,344,0,5
+CUST00799,Champions,344,0,7
+CUST00800,Champions,444,0,0
+CUST00801,At-Risk (High Friction),223,1,15
+CUST00802,Dormant / Lost,112,0,48
+CUST00803,Champions,344,0,16
+CUST00804,Discount-Sensitive / Needs Nurturing,412,0,7
+CUST00805,Discount-Sensitive / Needs Nurturing,311,0,18
+CUST00806,Discount-Sensitive / Needs Nurturing,412,0,7
+CUST00807,Discount-Sensitive / Needs Nurturing,222,0,14
+CUST00808,At-Risk (High Friction),343,1,21
+CUST00809,At-Risk (High Friction),422,1,1
+CUST00810,Dormant / Lost,111,0,37
+CUST00811,Dormant / Lost,143,0,30
+CUST00812,Dormant / Lost,111,0,27
+CUST00813,At-Risk (High Friction),444,1,1
+CUST00814,Dormant / Lost,224,0,16
+CUST00815,Dormant / Lost,123,0,31
+CUST00816,At-Risk (High Friction),323,1,15
+CUST00817,Champions,444,0,0
+CUST00818,Dormant / Lost,112,0,36
+CUST00819,Champions,333,0,0
+CUST00820,Dormant / Lost,121,0,46
+CUST00821,At-Risk (High Friction),232,1,27
+CUST00822,At-Risk (High Friction),244,1,30
+CUST00823,Dormant / Lost,143,0,33
+CUST00824,Champions,433,0,0
+CUST00825,Dormant / Lost,211,0,31
+CUST00826,Dormant / Lost,144,0,34
+CUST00827,Discount-Sensitive / Needs Nurturing,312,0,2
+CUST00828,Dormant / Lost,211,0,17
+CUST00829,Champions,344,0,6
+CUST00830,Loyal Customers,432,0,6
+CUST00831,At-Risk (High Friction),422,2,0
+CUST00832,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00833,Discount-Sensitive / Needs Nurturing,212,0,4
+CUST00834,Champions,433,0,6
+CUST00835,Loyal Customers,144,0,12
+CUST00836,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00837,Discount-Sensitive / Needs Nurturing,422,0,8
+CUST00838,At-Risk (High Friction),444,1,12
+CUST00839,Dormant / Lost,132,0,31
+CUST00840,Champions,344,0,0
+CUST00841,Dormant / Lost,244,0,29
+CUST00842,At-Risk (High Friction),244,1,1
+CUST00843,Discount-Sensitive / Needs Nurturing,311,1,3
+CUST00844,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00845,At-Risk (High Friction),233,1,20
+CUST00846,At-Risk (High Friction),344,1,0
+CUST00847,Champions,444,0,4
+CUST00848,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00849,Champions,444,0,14
+CUST00850,At-Risk (High Friction),423,1,4
+CUST00851,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST00852,Loyal Customers,332,0,15
+CUST00853,Discount-Sensitive / Needs Nurturing,311,1,13
+CUST00854,Dormant / Lost,133,0,44
+CUST00855,Dormant / Lost,111,0,52
+CUST00856,Dormant / Lost,113,0,27
+CUST00857,At-Risk (High Friction),244,1,4
+CUST00858,Loyal Customers,233,0,13
+CUST00859,Dormant / Lost,133,0,36
+CUST00860,At-Risk (High Friction),212,1,23
+CUST00861,Dormant / Lost,132,0,29
+CUST00862,Dormant / Lost,134,0,60
+CUST00863,Champions,433,0,4
+CUST00864,Dormant / Lost,122,0,24
+CUST00865,At-Risk (High Friction),322,1,15
+CUST00866,Discount-Sensitive / Needs Nurturing,312,0,1
+CUST00867,Discount-Sensitive / Needs Nurturing,411,1,22
+CUST00868,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00869,Loyal Customers,243,0,4
+CUST00870,Dormant / Lost,244,0,37
+CUST00871,Dormant / Lost,244,0,23
+CUST00872,Dormant / Lost,232,0,24
+CUST00873,Champions,434,0,13
+CUST00874,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST00875,Discount-Sensitive / Needs Nurturing,311,0,6
+CUST00876,At-Risk (High Friction),332,1,13
+CUST00877,Loyal Customers,332,0,24
+CUST00878,Discount-Sensitive / Needs Nurturing,123,0,14
+CUST00879,Dormant / Lost,144,0,24
+CUST00880,Champions,433,0,21
+CUST00881,Champions,444,0,9
+CUST00882,Discount-Sensitive / Needs Nurturing,221,1,11
+CUST00883,Dormant / Lost,234,0,21
+CUST00884,Dormant / Lost,111,0,55
+CUST00885,Champions,344,0,21
+CUST00886,Champions,443,0,12
+CUST00887,Champions,433,0,6
+CUST00888,Dormant / Lost,233,0,23
+CUST00889,Champions,333,0,11
+CUST00890,Discount-Sensitive / Needs Nurturing,411,1,8
+CUST00891,Champions,433,0,1
+CUST00892,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST00893,Dormant / Lost,223,0,37
+CUST00894,At-Risk (High Friction),422,1,9
+CUST00895,At-Risk (High Friction),332,1,21
+CUST00896,At-Risk (High Friction),444,1,12
+CUST00897,Discount-Sensitive / Needs Nurturing,411,0,2
+CUST00898,Dormant / Lost,144,0,60
+CUST00899,Dormant / Lost,111,0,47
+CUST00900,At-Risk (High Friction),322,1,10
+CUST00901,At-Risk (High Friction),333,2,11
+CUST00902,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00903,Discount-Sensitive / Needs Nurturing,311,1,11
+CUST00904,Champions,344,0,2
+CUST00905,Champions,344,0,0
+CUST00906,Discount-Sensitive / Needs Nurturing,322,0,12
+CUST00907,Dormant / Lost,133,0,60
+CUST00908,At-Risk (High Friction),323,1,0
+CUST00909,Dormant / Lost,111,0,32
+CUST00910,Dormant / Lost,212,0,22
+CUST00911,Champions,344,0,21
+CUST00912,Dormant / Lost,122,0,35
+CUST00913,Dormant / Lost,132,0,38
+CUST00914,Loyal Customers,332,0,8
+CUST00915,Dormant / Lost,233,0,26
+CUST00916,At-Risk (High Friction),444,1,0
+CUST00917,Dormant / Lost,132,0,60
+CUST00918,Dormant / Lost,122,0,43
+CUST00919,At-Risk (High Friction),422,1,5
+CUST00920,At-Risk (High Friction),334,1,12
+CUST00921,Dormant / Lost,112,0,49
+CUST00922,Discount-Sensitive / Needs Nurturing,412,0,2
+CUST00923,At-Risk (High Friction),344,1,16
+CUST00924,Champions,333,0,17
+CUST00925,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST00926,At-Risk (High Friction),432,1,2
+CUST00927,Dormant / Lost,111,0,60
+CUST00928,Dormant / Lost,111,0,60
+CUST00929,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST00930,At-Risk (High Friction),333,1,8
+CUST00931,Discount-Sensitive / Needs Nurturing,312,0,9
+CUST00932,Dormant / Lost,211,1,29
+CUST00933,Dormant / Lost,133,0,41
+CUST00934,At-Risk (High Friction),344,1,15
+CUST00935,Champions,344,0,9
+CUST00936,At-Risk (High Friction),323,1,3
+CUST00937,Loyal Customers,243,0,10
+CUST00938,At-Risk (High Friction),334,1,0
+CUST00939,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST00940,Dormant / Lost,122,0,49
+CUST00941,Dormant / Lost,144,0,46
+CUST00942,Discount-Sensitive / Needs Nurturing,411,1,5
+CUST00943,Dormant / Lost,144,0,60
+CUST00944,At-Risk (High Friction),244,1,15
+CUST00945,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST00946,Dormant / Lost,111,0,35
+CUST00947,Champions,344,0,19
+CUST00948,Dormant / Lost,211,0,19
+CUST00949,Dormant / Lost,122,0,17
+CUST00950,Dormant / Lost,134,0,50
+CUST00951,Discount-Sensitive / Needs Nurturing,311,0,6
+CUST00952,Champions,344,0,13
+CUST00953,Loyal Customers,432,0,0
+CUST00954,Discount-Sensitive / Needs Nurturing,421,0,5
+CUST00955,Discount-Sensitive / Needs Nurturing,321,0,16
+CUST00956,At-Risk (High Friction),344,1,15
+CUST00957,Loyal Customers,332,0,6
+CUST00958,Dormant / Lost,122,0,23
+CUST00959,Champions,344,0,20
+CUST00960,Dormant / Lost,134,0,16
+CUST00961,Dormant / Lost,144,0,43
+CUST00962,Discount-Sensitive / Needs Nurturing,411,1,19
+CUST00963,Dormant / Lost,211,0,20
+CUST00964,Dormant / Lost,133,0,47
+CUST00965,Discount-Sensitive / Needs Nurturing,421,2,1
+CUST00966,At-Risk (High Friction),313,1,19
+CUST00967,Dormant / Lost,123,0,53
+CUST00968,At-Risk (High Friction),244,1,4
+CUST00969,Champions,333,0,16
+CUST00970,Dormant / Lost,132,0,15
+CUST00971,Champions,344,0,9
+CUST00972,Champions,344,0,8
+CUST00973,Champions,443,0,4
+CUST00974,Loyal Customers,243,0,12
+CUST00975,Champions,333,0,4
+CUST00976,Champions,444,0,4
+CUST00977,Discount-Sensitive / Needs Nurturing,422,0,8
+CUST00978,Dormant / Lost,111,0,56
+CUST00979,Dormant / Lost,244,0,28
+CUST00980,Dormant / Lost,211,0,21
+CUST00981,Dormant / Lost,244,0,22
+CUST00982,Loyal Customers,232,0,11
+CUST00983,Dormant / Lost,122,0,43
+CUST00984,Discount-Sensitive / Needs Nurturing,322,0,3
+CUST00985,Dormant / Lost,211,1,20
+CUST00986,Champions,343,0,3
+CUST00987,At-Risk (High Friction),444,1,0
+CUST00988,Champions,444,0,1
+CUST00989,Dormant / Lost,144,0,47
+CUST00990,Dormant / Lost,144,0,37
+CUST00991,Champions,344,0,16
+CUST00992,Dormant / Lost,144,0,46
+CUST00993,Dormant / Lost,144,0,39
+CUST00994,Champions,344,0,5
+CUST00995,Dormant / Lost,133,0,33
+CUST00996,At-Risk (High Friction),443,1,3
+CUST00997,Dormant / Lost,111,0,36
+CUST00998,Champions,333,0,23
+CUST00999,Dormant / Lost,144,0,28
+CUST01000,Champions,333,0,19
+CUST01001,Dormant / Lost,144,0,57
+CUST01002,Loyal Customers,243,0,12
+CUST01003,Dormant / Lost,111,0,43
+CUST01004,Dormant / Lost,144,0,49
+CUST01005,Dormant / Lost,112,0,19
+CUST01006,Discount-Sensitive / Needs Nurturing,411,0,4
+CUST01007,Loyal Customers,232,0,9
+CUST01008,Dormant / Lost,111,0,50
+CUST01009,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01010,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01011,Dormant / Lost,132,0,60
+CUST01012,At-Risk (High Friction),333,1,8
+CUST01013,Dormant / Lost,122,0,53
+CUST01014,Dormant / Lost,144,0,23
+CUST01015,Loyal Customers,332,0,3
+CUST01016,Discount-Sensitive / Needs Nurturing,421,0,1
+CUST01017,Loyal Customers,144,0,13
+CUST01018,Discount-Sensitive / Needs Nurturing,411,1,7
+CUST01019,Dormant / Lost,122,0,59
+CUST01020,Dormant / Lost,111,0,29
+CUST01021,At-Risk (High Friction),422,1,0
+CUST01022,Dormant / Lost,122,0,40
+CUST01023,Dormant / Lost,111,0,47
+CUST01024,Discount-Sensitive / Needs Nurturing,411,0,12
+CUST01025,At-Risk (High Friction),344,1,6
+CUST01026,Discount-Sensitive / Needs Nurturing,321,0,17
+CUST01027,At-Risk (High Friction),334,1,12
+CUST01028,Dormant / Lost,113,0,45
+CUST01029,Loyal Customers,232,0,12
+CUST01030,Champions,344,0,0
+CUST01031,Dormant / Lost,143,0,48
+CUST01032,Discount-Sensitive / Needs Nurturing,411,0,6
+CUST01033,At-Risk (High Friction),444,2,0
+CUST01034,Dormant / Lost,244,0,22
+CUST01035,Champions,444,0,0
+CUST01036,Dormant / Lost,144,0,29
+CUST01037,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01038,At-Risk (High Friction),332,1,5
+CUST01039,Dormant / Lost,232,0,26
+CUST01040,Dormant / Lost,111,0,26
+CUST01041,Dormant / Lost,111,0,34
+CUST01042,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01043,Discount-Sensitive / Needs Nurturing,211,0,8
+CUST01044,Dormant / Lost,213,0,21
+CUST01045,Discount-Sensitive / Needs Nurturing,122,0,14
+CUST01046,Discount-Sensitive / Needs Nurturing,212,0,9
+CUST01047,Dormant / Lost,111,0,26
+CUST01048,Dormant / Lost,211,0,31
+CUST01049,Dormant / Lost,111,0,25
+CUST01050,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01051,Dormant / Lost,222,0,26
+CUST01052,Dormant / Lost,111,0,42
+CUST01053,Dormant / Lost,123,0,32
+CUST01054,Dormant / Lost,143,0,41
+CUST01055,Dormant / Lost,134,0,37
+CUST01056,At-Risk (High Friction),344,1,3
+CUST01057,Discount-Sensitive / Needs Nurturing,411,1,10
+CUST01058,Dormant / Lost,232,0,25
+CUST01059,Dormant / Lost,111,0,30
+CUST01060,At-Risk (High Friction),322,1,10
+CUST01061,Loyal Customers,432,0,0
+CUST01062,Dormant / Lost,143,0,50
+CUST01063,Discount-Sensitive / Needs Nurturing,411,1,4
+CUST01064,Discount-Sensitive / Needs Nurturing,421,0,14
+CUST01065,Discount-Sensitive / Needs Nurturing,422,0,3
+CUST01066,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST01067,Discount-Sensitive / Needs Nurturing,422,0,6
+CUST01068,Dormant / Lost,144,0,16
+CUST01069,Discount-Sensitive / Needs Nurturing,312,0,13
+CUST01070,Champions,444,0,4
+CUST01071,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST01072,Dormant / Lost,111,0,40
+CUST01073,At-Risk (High Friction),234,1,29
+CUST01074,Dormant / Lost,232,0,18
+CUST01075,At-Risk (High Friction),322,2,0
+CUST01076,Loyal Customers,243,0,6
+CUST01077,Dormant / Lost,212,0,22
+CUST01078,Dormant / Lost,121,0,39
+CUST01079,Dormant / Lost,112,0,33
+CUST01080,Dormant / Lost,232,0,16
+CUST01081,Champions,434,0,19
+CUST01082,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST01083,Dormant / Lost,121,0,49
+CUST01084,Dormant / Lost,244,0,25
+CUST01085,Dormant / Lost,112,0,60
+CUST01086,At-Risk (High Friction),243,1,0
+CUST01087,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01088,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01089,Discount-Sensitive / Needs Nurturing,411,0,11
+CUST01090,Dormant / Lost,122,0,35
+CUST01091,Discount-Sensitive / Needs Nurturing,211,1,8
+CUST01092,Dormant / Lost,144,0,15
+CUST01093,Dormant / Lost,132,0,60
+CUST01094,Dormant / Lost,244,0,15
+CUST01095,Discount-Sensitive / Needs Nurturing,322,0,16
+CUST01096,Champions,444,0,11
+CUST01097,Dormant / Lost,143,0,45
+CUST01098,Dormant / Lost,122,0,33
+CUST01099,Champions,444,0,0
+CUST01100,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01101,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST01102,Dormant / Lost,244,0,20
+CUST01103,At-Risk (High Friction),233,1,15
+CUST01104,Dormant / Lost,233,0,34
+CUST01105,Dormant / Lost,232,0,17
+CUST01106,Discount-Sensitive / Needs Nurturing,212,0,14
+CUST01107,Dormant / Lost,222,0,20
+CUST01108,Champions,333,0,0
+CUST01109,Discount-Sensitive / Needs Nurturing,411,0,8
+CUST01110,Dormant / Lost,143,0,60
+CUST01111,At-Risk (High Friction),244,1,17
+CUST01112,At-Risk (High Friction),333,1,7
+CUST01113,Loyal Customers,232,0,13
+CUST01114,Dormant / Lost,111,0,29
+CUST01115,At-Risk (High Friction),444,2,12
+CUST01116,At-Risk (High Friction),313,1,17
+CUST01117,Champions,344,0,0
+CUST01118,Dormant / Lost,143,0,51
+CUST01119,Dormant / Lost,211,0,19
+CUST01120,Champions,333,0,22
+CUST01121,Discount-Sensitive / Needs Nurturing,211,0,0
+CUST01122,Discount-Sensitive / Needs Nurturing,412,0,16
+CUST01123,Dormant / Lost,122,0,29
+CUST01124,Dormant / Lost,144,0,25
+CUST01125,Dormant / Lost,144,0,54
+CUST01126,Discount-Sensitive / Needs Nurturing,423,0,0
+CUST01127,Dormant / Lost,121,0,23
+CUST01128,Dormant / Lost,112,0,36
+CUST01129,Dormant / Lost,111,0,28
+CUST01130,Dormant / Lost,233,0,27
+CUST01131,At-Risk (High Friction),434,1,4
+CUST01132,Champions,444,0,0
+CUST01133,Discount-Sensitive / Needs Nurturing,321,0,2
+CUST01134,Loyal Customers,244,0,9
+CUST01135,Dormant / Lost,233,0,18
+CUST01136,At-Risk (High Friction),244,1,31
+CUST01137,Dormant / Lost,232,0,19
+CUST01138,Dormant / Lost,143,0,37
+CUST01139,Discount-Sensitive / Needs Nurturing,413,0,0
+CUST01140,At-Risk (High Friction),444,1,6
+CUST01141,Dormant / Lost,211,0,29
+CUST01142,Discount-Sensitive / Needs Nurturing,322,0,6
+CUST01143,Discount-Sensitive / Needs Nurturing,411,0,10
+CUST01144,Champions,333,0,10
+CUST01145,Dormant / Lost,132,0,38
+CUST01146,Champions,444,0,6
+CUST01147,Champions,443,0,3
+CUST01148,Dormant / Lost,244,0,26
+CUST01149,Dormant / Lost,244,0,20
+CUST01150,Dormant / Lost,143,0,35
+CUST01151,Dormant / Lost,233,0,26
+CUST01152,At-Risk (High Friction),444,1,17
+CUST01153,Discount-Sensitive / Needs Nurturing,311,1,2
+CUST01154,Champions,333,0,10
+CUST01155,At-Risk (High Friction),433,2,5
+CUST01156,Champions,433,0,5
+CUST01157,Champions,444,0,10
+CUST01158,Champions,334,0,6
+CUST01159,Loyal Customers,243,0,7
+CUST01160,Dormant / Lost,132,0,32
+CUST01161,Dormant / Lost,144,0,31
+CUST01162,Dormant / Lost,123,0,54
+CUST01163,Dormant / Lost,111,0,60
+CUST01164,Discount-Sensitive / Needs Nurturing,312,0,7
+CUST01165,Dormant / Lost,122,0,31
+CUST01166,At-Risk (High Friction),333,1,0
+CUST01167,Champions,444,0,0
+CUST01168,Discount-Sensitive / Needs Nurturing,411,0,2
+CUST01169,At-Risk (High Friction),312,1,5
+CUST01170,Dormant / Lost,122,0,41
+CUST01171,Dormant / Lost,111,0,28
+CUST01172,Champions,344,0,6
+CUST01173,Dormant / Lost,244,0,18
+CUST01174,Loyal Customers,232,0,10
+CUST01175,Champions,344,0,7
+CUST01176,Dormant / Lost,111,0,44
+CUST01177,Champions,333,0,8
+CUST01178,Dormant / Lost,232,0,23
+CUST01179,Discount-Sensitive / Needs Nurturing,211,0,8
+CUST01180,At-Risk (High Friction),423,2,10
+CUST01181,Discount-Sensitive / Needs Nurturing,111,0,14
+CUST01182,Dormant / Lost,233,0,31
+CUST01183,Loyal Customers,432,0,3
+CUST01184,Champions,333,0,25
+CUST01185,Champions,444,0,17
+CUST01186,Dormant / Lost,133,0,36
+CUST01187,At-Risk (High Friction),332,1,13
+CUST01188,Discount-Sensitive / Needs Nurturing,221,1,8
+CUST01189,Dormant / Lost,133,0,16
+CUST01190,Champions,333,0,0
+CUST01191,Discount-Sensitive / Needs Nurturing,311,0,13
+CUST01192,Champions,433,0,14
+CUST01193,Dormant / Lost,111,0,60
+CUST01194,At-Risk (High Friction),232,1,34
+CUST01195,Discount-Sensitive / Needs Nurturing,211,0,2
+CUST01196,Dormant / Lost,233,0,16
+CUST01197,Dormant / Lost,221,0,18
+CUST01198,Discount-Sensitive / Needs Nurturing,311,1,6
+CUST01199,Dormant / Lost,133,0,60
+CUST01200,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST01201,Dormant / Lost,144,0,24
+CUST01202,Dormant / Lost,111,0,33
+CUST01203,Discount-Sensitive / Needs Nurturing,321,0,7
+CUST01204,Dormant / Lost,244,0,17
+CUST01205,Dormant / Lost,132,0,38
+CUST01206,Dormant / Lost,211,0,30
+CUST01207,Dormant / Lost,221,0,21
+CUST01208,Dormant / Lost,232,0,15
+CUST01209,Champions,443,0,1
+CUST01210,Dormant / Lost,111,0,54
+CUST01211,At-Risk (High Friction),444,2,2
+CUST01212,Champions,444,0,0
+CUST01213,Dormant / Lost,111,0,33
+CUST01214,Dormant / Lost,234,0,31
+CUST01215,Dormant / Lost,233,0,25
+CUST01216,Dormant / Lost,212,0,24
+CUST01217,Dormant / Lost,122,0,36
+CUST01218,Champions,444,0,2
+CUST01219,Dormant / Lost,221,1,20
+CUST01220,Dormant / Lost,212,0,25
+CUST01221,Discount-Sensitive / Needs Nurturing,411,0,21
+CUST01222,Discount-Sensitive / Needs Nurturing,412,0,14
+CUST01223,Dormant / Lost,244,0,29
+CUST01224,Discount-Sensitive / Needs Nurturing,312,0,7
+CUST01225,Discount-Sensitive / Needs Nurturing,211,1,13
+CUST01226,At-Risk (High Friction),333,1,14
+CUST01227,At-Risk (High Friction),343,1,6
+CUST01228,Dormant / Lost,133,0,28
+CUST01229,Loyal Customers,132,0,8
+CUST01230,Dormant / Lost,222,0,24
+CUST01231,Dormant / Lost,111,0,41
+CUST01232,Dormant / Lost,121,0,39
+CUST01233,Champions,344,0,5
+CUST01234,Dormant / Lost,233,0,32
+CUST01235,Dormant / Lost,143,0,26
+CUST01236,Champions,444,0,0
+CUST01237,Loyal Customers,232,0,10
+CUST01238,At-Risk (High Friction),244,1,14
+CUST01239,Dormant / Lost,111,0,35
+CUST01240,Discount-Sensitive / Needs Nurturing,411,0,14
+CUST01241,Discount-Sensitive / Needs Nurturing,311,0,15
+CUST01242,At-Risk (High Friction),344,1,15
+CUST01243,Loyal Customers,232,0,14
+CUST01244,At-Risk (High Friction),344,1,4
+CUST01245,Dormant / Lost,122,0,60
+CUST01246,Dormant / Lost,133,0,60
+CUST01247,At-Risk (High Friction),412,1,0
+CUST01248,Dormant / Lost,212,0,15
+CUST01249,Champions,333,0,11
+CUST01250,Dormant / Lost,111,0,35
+CUST01251,Champions,344,0,10
+CUST01252,Champions,333,0,18
+CUST01253,Dormant / Lost,223,0,27
+CUST01254,At-Risk (High Friction),223,1,4
+CUST01255,At-Risk (High Friction),213,1,15
+CUST01256,Dormant / Lost,111,0,56
+CUST01257,At-Risk (High Friction),343,1,4
+CUST01258,Dormant / Lost,144,0,60
+CUST01259,At-Risk (High Friction),244,1,10
+CUST01260,Discount-Sensitive / Needs Nurturing,411,0,8
+CUST01261,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01262,Discount-Sensitive / Needs Nurturing,411,0,9
+CUST01263,At-Risk (High Friction),344,1,24
+CUST01264,Discount-Sensitive / Needs Nurturing,323,0,16
+CUST01265,Discount-Sensitive / Needs Nurturing,422,0,10
+CUST01266,Champions,344,0,17
+CUST01267,At-Risk (High Friction),344,1,26
+CUST01268,At-Risk (High Friction),444,1,2
+CUST01269,Discount-Sensitive / Needs Nurturing,311,0,18
+CUST01270,Discount-Sensitive / Needs Nurturing,311,1,20
+CUST01271,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST01272,Discount-Sensitive / Needs Nurturing,312,0,8
+CUST01273,Dormant / Lost,122,0,22
+CUST01274,Champions,444,0,0
+CUST01275,Champions,333,0,0
+CUST01276,Dormant / Lost,233,0,22
+CUST01277,Loyal Customers,243,0,12
+CUST01278,Champions,333,0,6
+CUST01279,Dormant / Lost,212,0,31
+CUST01280,Champions,344,0,0
+CUST01281,Dormant / Lost,132,0,43
+CUST01282,Dormant / Lost,211,1,22
+CUST01283,At-Risk (High Friction),344,1,0
+CUST01284,Dormant / Lost,144,0,25
+CUST01285,Dormant / Lost,244,0,36
+CUST01286,Dormant / Lost,133,0,45
+CUST01287,Loyal Customers,232,0,14
+CUST01288,Dormant / Lost,111,0,25
+CUST01289,Discount-Sensitive / Needs Nurturing,411,0,7
+CUST01290,Discount-Sensitive / Needs Nurturing,322,0,15
+CUST01291,Dormant / Lost,133,0,29
+CUST01292,Discount-Sensitive / Needs Nurturing,323,0,24
+CUST01293,Champions,444,0,1
+CUST01294,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01295,Dormant / Lost,234,0,20
+CUST01296,Discount-Sensitive / Needs Nurturing,422,0,15
+CUST01297,At-Risk (High Friction),432,1,4
+CUST01298,Dormant / Lost,132,0,60
+CUST01299,Dormant / Lost,133,0,35
+CUST01300,At-Risk (High Friction),344,1,6
+CUST01301,Dormant / Lost,232,0,25
+CUST01302,Champions,444,0,0
+CUST01303,At-Risk (High Friction),422,1,0
+CUST01304,Champions,343,0,0
+CUST01305,Discount-Sensitive / Needs Nurturing,311,0,4
+CUST01306,Champions,344,0,6
+CUST01307,Dormant / Lost,122,0,38
+CUST01308,Dormant / Lost,233,0,33
+CUST01309,Loyal Customers,243,0,5
+CUST01310,Dormant / Lost,144,0,19
+CUST01311,Champions,344,0,19
+CUST01312,Champions,444,0,0
+CUST01313,Champions,444,0,0
+CUST01314,Champions,444,0,0
+CUST01315,Dormant / Lost,111,0,52
+CUST01316,Discount-Sensitive / Needs Nurturing,211,0,14
+CUST01317,Dormant / Lost,133,0,48
+CUST01318,Dormant / Lost,121,0,24
+CUST01319,Discount-Sensitive / Needs Nurturing,211,0,14
+CUST01320,Dormant / Lost,132,0,40
+CUST01321,Dormant / Lost,243,0,17
+CUST01322,Dormant / Lost,233,0,20
+CUST01323,Dormant / Lost,132,0,46
+CUST01324,Dormant / Lost,112,0,35
+CUST01325,Dormant / Lost,144,0,43
+CUST01326,Dormant / Lost,134,0,23
+CUST01327,Loyal Customers,244,0,4
+CUST01328,Discount-Sensitive / Needs Nurturing,322,0,13
+CUST01329,Loyal Customers,332,0,9
+CUST01330,Champions,444,0,2
+CUST01331,At-Risk (High Friction),444,1,0
+CUST01332,Champions,433,0,6
+CUST01333,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01334,Dormant / Lost,133,0,39
+CUST01335,At-Risk (High Friction),233,1,0
+CUST01336,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST01337,Discount-Sensitive / Needs Nurturing,311,0,18
+CUST01338,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01339,Dormant / Lost,111,0,37
+CUST01340,Dormant / Lost,211,0,16
+CUST01341,Discount-Sensitive / Needs Nurturing,311,0,26
+CUST01342,Dormant / Lost,233,0,23
+CUST01343,Champions,444,0,7
+CUST01344,Dormant / Lost,112,0,60
+CUST01345,Discount-Sensitive / Needs Nurturing,313,0,3
+CUST01346,Champions,344,0,17
+CUST01347,Dormant / Lost,211,0,27
+CUST01348,Dormant / Lost,133,0,22
+CUST01349,Dormant / Lost,223,0,22
+CUST01350,Dormant / Lost,122,0,26
+CUST01351,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST01352,Dormant / Lost,244,0,31
+CUST01353,Dormant / Lost,211,1,19
+CUST01354,At-Risk (High Friction),422,1,0
+CUST01355,Dormant / Lost,211,0,28
+CUST01356,At-Risk (High Friction),322,1,17
+CUST01357,Dormant / Lost,244,0,23
+CUST01358,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST01359,Dormant / Lost,244,0,15
+CUST01360,Dormant / Lost,144,0,35
+CUST01361,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01362,Loyal Customers,233,0,6
+CUST01363,Loyal Customers,233,0,11
+CUST01364,Dormant / Lost,112,0,35
+CUST01365,Dormant / Lost,121,0,47
+CUST01366,Dormant / Lost,244,0,30
+CUST01367,Discount-Sensitive / Needs Nurturing,311,1,16
+CUST01368,Dormant / Lost,111,0,60
+CUST01369,Discount-Sensitive / Needs Nurturing,411,1,11
+CUST01370,Dormant / Lost,134,0,35
+CUST01371,At-Risk (High Friction),423,1,2
+CUST01372,Dormant / Lost,211,1,31
+CUST01373,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST01374,Dormant / Lost,211,0,24
+CUST01375,Champions,333,0,27
+CUST01376,Discount-Sensitive / Needs Nurturing,311,0,18
+CUST01377,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01378,Dormant / Lost,211,0,21
+CUST01379,Dormant / Lost,113,0,40
+CUST01380,Champions,343,0,11
+CUST01381,Champions,444,0,0
+CUST01382,At-Risk (High Friction),432,1,0
+CUST01383,At-Risk (High Friction),433,1,3
+CUST01384,Dormant / Lost,144,0,24
+CUST01385,At-Risk (High Friction),443,1,4
+CUST01386,At-Risk (High Friction),444,1,0
+CUST01387,Dormant / Lost,244,0,30
+CUST01388,Discount-Sensitive / Needs Nurturing,223,0,11
+CUST01389,Loyal Customers,233,0,3
+CUST01390,Champions,433,0,6
+CUST01391,Dormant / Lost,234,0,20
+CUST01392,Discount-Sensitive / Needs Nurturing,412,0,3
+CUST01393,Dormant / Lost,233,0,18
+CUST01394,Champions,444,0,6
+CUST01395,Champions,344,0,9
+CUST01396,Dormant / Lost,211,0,21
+CUST01397,Champions,444,0,0
+CUST01398,At-Risk (High Friction),312,1,0
+CUST01399,At-Risk (High Friction),444,1,6
+CUST01400,Dormant / Lost,121,0,38
+CUST01401,Dormant / Lost,222,0,23
+CUST01402,Dormant / Lost,122,0,47
+CUST01403,Dormant / Lost,133,0,53
+CUST01404,Dormant / Lost,144,0,24
+CUST01405,Dormant / Lost,133,0,20
+CUST01406,Dormant / Lost,144,0,46
+CUST01407,Dormant / Lost,132,0,17
+CUST01408,Dormant / Lost,121,0,60
+CUST01409,Champions,343,0,0
+CUST01410,Dormant / Lost,144,0,18
+CUST01411,Dormant / Lost,144,0,51
+CUST01412,Discount-Sensitive / Needs Nurturing,211,0,9
+CUST01413,Dormant / Lost,111,0,39
+CUST01414,At-Risk (High Friction),333,1,17
+CUST01415,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01416,At-Risk (High Friction),344,3,20
+CUST01417,Dormant / Lost,144,0,26
+CUST01418,Dormant / Lost,122,0,35
+CUST01419,Champions,333,0,11
+CUST01420,At-Risk (High Friction),234,1,14
+CUST01421,At-Risk (High Friction),312,1,30
+CUST01422,At-Risk (High Friction),333,1,17
+CUST01423,Discount-Sensitive / Needs Nurturing,321,0,11
+CUST01424,Dormant / Lost,213,0,24
+CUST01425,Discount-Sensitive / Needs Nurturing,312,0,5
+CUST01426,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01427,At-Risk (High Friction),444,2,9
+CUST01428,Discount-Sensitive / Needs Nurturing,311,1,13
+CUST01429,Champions,344,0,3
+CUST01430,At-Risk (High Friction),433,3,3
+CUST01431,At-Risk (High Friction),423,1,5
+CUST01432,Dormant / Lost,232,0,25
+CUST01433,Dormant / Lost,233,0,36
+CUST01434,At-Risk (High Friction),443,1,4
+CUST01435,Dormant / Lost,113,0,25
+CUST01436,Discount-Sensitive / Needs Nurturing,423,0,2
+CUST01437,Dormant / Lost,144,0,58
+CUST01438,Dormant / Lost,123,0,36
+CUST01439,At-Risk (High Friction),444,1,0
+CUST01440,At-Risk (High Friction),444,1,1
+CUST01441,Dormant / Lost,111,0,60
+CUST01442,Dormant / Lost,233,0,18
+CUST01443,Champions,444,0,9
+CUST01444,Discount-Sensitive / Needs Nurturing,322,0,3
+CUST01445,Dormant / Lost,244,0,29
+CUST01446,Dormant / Lost,133,0,21
+CUST01447,Champions,433,0,16
+CUST01448,Dormant / Lost,122,0,36
+CUST01449,Discount-Sensitive / Needs Nurturing,421,1,0
+CUST01450,Dormant / Lost,243,0,33
+CUST01451,At-Risk (High Friction),323,1,7
+CUST01452,Dormant / Lost,234,0,18
+CUST01453,Loyal Customers,234,0,9
+CUST01454,Loyal Customers,233,0,13
+CUST01455,Dormant / Lost,132,0,60
+CUST01456,At-Risk (High Friction),412,1,0
+CUST01457,Dormant / Lost,134,0,46
+CUST01458,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST01459,Dormant / Lost,244,0,18
+CUST01460,Dormant / Lost,233,0,37
+CUST01461,Dormant / Lost,232,0,35
+CUST01462,Discount-Sensitive / Needs Nurturing,221,0,13
+CUST01463,Dormant / Lost,122,0,60
+CUST01464,Discount-Sensitive / Needs Nurturing,322,0,7
+CUST01465,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST01466,Champions,333,0,4
+CUST01467,Dormant / Lost,221,0,17
+CUST01468,Dormant / Lost,112,0,20
+CUST01469,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST01470,Dormant / Lost,133,0,60
+CUST01471,Dormant / Lost,243,0,21
+CUST01472,At-Risk (High Friction),444,1,0
+CUST01473,Champions,333,0,9
+CUST01474,At-Risk (High Friction),322,2,0
+CUST01475,Dormant / Lost,211,0,18
+CUST01476,Dormant / Lost,232,0,29
+CUST01477,Champions,343,0,13
+CUST01478,Champions,344,0,24
+CUST01479,Loyal Customers,332,0,9
+CUST01480,Dormant / Lost,111,0,60
+CUST01481,Dormant / Lost,233,0,17
+CUST01482,Dormant / Lost,144,0,44
+CUST01483,Champions,444,0,7
+CUST01484,Dormant / Lost,232,0,15
+CUST01485,Dormant / Lost,233,0,17
+CUST01486,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST01487,Dormant / Lost,143,0,45
+CUST01488,At-Risk (High Friction),343,1,3
+CUST01489,At-Risk (High Friction),344,1,0
+CUST01490,Dormant / Lost,244,0,39
+CUST01491,Dormant / Lost,234,0,16
+CUST01492,At-Risk (High Friction),334,1,18
+CUST01493,Discount-Sensitive / Needs Nurturing,421,0,16
+CUST01494,Dormant / Lost,132,0,56
+CUST01495,At-Risk (High Friction),244,1,7
+CUST01496,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST01497,At-Risk (High Friction),343,1,14
+CUST01498,At-Risk (High Friction),444,1,0
+CUST01499,Dormant / Lost,144,0,28
+CUST01500,Dormant / Lost,233,0,18
+CUST01501,Discount-Sensitive / Needs Nurturing,321,2,7
+CUST01502,Discount-Sensitive / Needs Nurturing,222,0,5
+CUST01503,Dormant / Lost,233,0,16
+CUST01504,Dormant / Lost,132,0,32
+CUST01505,Discount-Sensitive / Needs Nurturing,311,0,1
+CUST01506,Dormant / Lost,133,0,32
+CUST01507,Dormant / Lost,244,0,33
+CUST01508,Discount-Sensitive / Needs Nurturing,411,0,3
+CUST01509,At-Risk (High Friction),433,1,0
+CUST01510,Dormant / Lost,122,0,32
+CUST01511,Dormant / Lost,233,0,28
+CUST01512,At-Risk (High Friction),344,1,11
+CUST01513,Dormant / Lost,112,0,35
+CUST01514,Dormant / Lost,232,0,23
+CUST01515,Dormant / Lost,244,0,20
+CUST01516,Dormant / Lost,111,0,34
+CUST01517,Dormant / Lost,232,0,23
+CUST01518,Dormant / Lost,111,0,60
+CUST01519,Dormant / Lost,234,0,20
+CUST01520,Discount-Sensitive / Needs Nurturing,411,0,12
+CUST01521,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01522,Dormant / Lost,211,0,16
+CUST01523,At-Risk (High Friction),434,1,0
+CUST01524,At-Risk (High Friction),413,1,0
+CUST01525,Champions,333,0,19
+CUST01526,At-Risk (High Friction),433,2,2
+CUST01527,Dormant / Lost,133,0,60
+CUST01528,Discount-Sensitive / Needs Nurturing,211,0,10
+CUST01529,Dormant / Lost,112,0,39
+CUST01530,Dormant / Lost,144,0,35
+CUST01531,Dormant / Lost,122,0,48
+CUST01532,Dormant / Lost,143,0,29
+CUST01533,Dormant / Lost,111,0,22
+CUST01534,Discount-Sensitive / Needs Nurturing,411,0,15
+CUST01535,Champions,444,0,6
+CUST01536,At-Risk (High Friction),412,1,0
+CUST01537,Dormant / Lost,211,0,34
+CUST01538,Dormant / Lost,211,0,17
+CUST01539,Dormant / Lost,111,0,29
+CUST01540,Dormant / Lost,133,0,29
+CUST01541,Discount-Sensitive / Needs Nurturing,311,0,26
+CUST01542,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01543,Dormant / Lost,112,0,31
+CUST01544,Dormant / Lost,244,0,29
+CUST01545,Dormant / Lost,222,0,28
+CUST01546,At-Risk (High Friction),443,2,0
+CUST01547,Dormant / Lost,244,0,16
+CUST01548,Champions,343,0,18
+CUST01549,Dormant / Lost,133,0,45
+CUST01550,Dormant / Lost,232,0,37
+CUST01551,Dormant / Lost,211,0,18
+CUST01552,Dormant / Lost,243,0,19
+CUST01553,Dormant / Lost,111,0,27
+CUST01554,Loyal Customers,234,0,4
+CUST01555,Discount-Sensitive / Needs Nurturing,311,1,9
+CUST01556,Loyal Customers,332,0,0
+CUST01557,Loyal Customers,332,0,22
+CUST01558,Dormant / Lost,133,0,38
+CUST01559,At-Risk (High Friction),244,1,8
+CUST01560,Loyal Customers,432,0,6
+CUST01561,Dormant / Lost,111,0,16
+CUST01562,At-Risk (High Friction),322,1,4
+CUST01563,At-Risk (High Friction),422,1,0
+CUST01564,Dormant / Lost,122,0,45
+CUST01565,Champions,333,0,8
+CUST01566,Discount-Sensitive / Needs Nurturing,411,0,6
+CUST01567,Dormant / Lost,122,0,60
+CUST01568,Dormant / Lost,122,0,31
+CUST01569,Dormant / Lost,233,0,22
+CUST01570,Dormant / Lost,121,0,34
+CUST01571,Dormant / Lost,144,0,51
+CUST01572,Dormant / Lost,112,0,45
+CUST01573,At-Risk (High Friction),244,1,13
+CUST01574,Dormant / Lost,133,0,35
+CUST01575,Dormant / Lost,134,0,42
+CUST01576,At-Risk (High Friction),223,1,23
+CUST01577,Dormant / Lost,211,0,16
+CUST01578,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST01579,Champions,344,0,16
+CUST01580,Discount-Sensitive / Needs Nurturing,421,0,10
+CUST01581,At-Risk (High Friction),444,1,5
+CUST01582,At-Risk (High Friction),344,1,14
+CUST01583,Dormant / Lost,132,0,42
+CUST01584,Champions,444,0,0
+CUST01585,Discount-Sensitive / Needs Nurturing,411,0,9
+CUST01586,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01587,Dormant / Lost,243,0,39
+CUST01588,Dormant / Lost,133,0,38
+CUST01589,Dormant / Lost,121,0,24
+CUST01590,Dormant / Lost,222,0,29
+CUST01591,Dormant / Lost,133,0,23
+CUST01592,Dormant / Lost,211,0,26
+CUST01593,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01594,Champions,333,0,0
+CUST01595,Loyal Customers,332,0,11
+CUST01596,Champions,344,0,13
+CUST01597,At-Risk (High Friction),343,1,17
+CUST01598,Loyal Customers,232,0,0
+CUST01599,Dormant / Lost,232,0,35
+CUST01600,Discount-Sensitive / Needs Nurturing,411,0,9
+CUST01601,At-Risk (High Friction),344,1,1
+CUST01602,Loyal Customers,432,0,7
+CUST01603,Dormant / Lost,133,0,27
+CUST01604,Champions,343,0,33
+CUST01605,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST01606,Dormant / Lost,111,0,36
+CUST01607,Dormant / Lost,112,0,37
+CUST01608,Discount-Sensitive / Needs Nurturing,311,0,17
+CUST01609,At-Risk (High Friction),232,1,4
+CUST01610,Loyal Customers,233,0,12
+CUST01611,Champions,343,0,6
+CUST01612,Dormant / Lost,111,0,60
+CUST01613,Dormant / Lost,122,0,60
+CUST01614,Loyal Customers,244,0,4
+CUST01615,At-Risk (High Friction),432,1,3
+CUST01616,Dormant / Lost,144,0,17
+CUST01617,At-Risk (High Friction),234,1,6
+CUST01618,Dormant / Lost,244,0,30
+CUST01619,Loyal Customers,432,0,5
+CUST01620,Champions,444,0,2
+CUST01621,At-Risk (High Friction),344,1,3
+CUST01622,Champions,444,0,4
+CUST01623,Dormant / Lost,122,0,60
+CUST01624,Loyal Customers,233,0,11
+CUST01625,At-Risk (High Friction),432,1,3
+CUST01626,Champions,333,0,1
+CUST01627,Dormant / Lost,133,0,53
+CUST01628,Dormant / Lost,132,0,25
+CUST01629,Dormant / Lost,222,0,18
+CUST01630,At-Risk (High Friction),444,1,10
+CUST01631,At-Risk (High Friction),444,1,0
+CUST01632,Discount-Sensitive / Needs Nurturing,412,0,11
+CUST01633,At-Risk (High Friction),332,1,19
+CUST01634,Discount-Sensitive / Needs Nurturing,311,0,5
+CUST01635,At-Risk (High Friction),344,1,5
+CUST01636,Discount-Sensitive / Needs Nurturing,411,0,9
+CUST01637,At-Risk (High Friction),344,1,19
+CUST01638,Champions,344,0,22
+CUST01639,Dormant / Lost,123,0,29
+CUST01640,Discount-Sensitive / Needs Nurturing,211,0,12
+CUST01641,Dormant / Lost,233,0,22
+CUST01642,Champions,444,0,0
+CUST01643,Dormant / Lost,143,0,30
+CUST01644,Loyal Customers,244,0,8
+CUST01645,Loyal Customers,233,0,14
+CUST01646,Champions,344,0,5
+CUST01647,Champions,444,0,0
+CUST01648,Dormant / Lost,111,0,23
+CUST01649,Dormant / Lost,111,0,56
+CUST01650,Dormant / Lost,212,0,21
+CUST01651,At-Risk (High Friction),233,1,0
+CUST01652,At-Risk (High Friction),344,1,13
+CUST01653,At-Risk (High Friction),233,1,5
+CUST01654,Dormant / Lost,212,0,26
+CUST01655,Champions,444,0,7
+CUST01656,Champions,443,0,2
+CUST01657,Dormant / Lost,111,0,60
+CUST01658,At-Risk (High Friction),344,2,13
+CUST01659,Discount-Sensitive / Needs Nurturing,222,0,13
+CUST01660,Champions,444,0,0
+CUST01661,Dormant / Lost,121,0,18
+CUST01662,Champions,333,0,6
+CUST01663,At-Risk (High Friction),444,2,14
+CUST01664,Loyal Customers,233,0,4
+CUST01665,Discount-Sensitive / Needs Nurturing,211,0,6
+CUST01666,Dormant / Lost,144,0,57
+CUST01667,Dormant / Lost,122,0,27
+CUST01668,Loyal Customers,244,0,14
+CUST01669,Dormant / Lost,122,0,26
+CUST01670,At-Risk (High Friction),423,1,5
+CUST01671,At-Risk (High Friction),244,1,22
+CUST01672,Champions,343,0,0
+CUST01673,Discount-Sensitive / Needs Nurturing,411,0,31
+CUST01674,Dormant / Lost,232,0,29
+CUST01675,Dormant / Lost,122,0,35
+CUST01676,Dormant / Lost,132,0,40
+CUST01677,Champions,444,0,6
+CUST01678,Champions,344,0,11
+CUST01679,Champions,333,0,16
+CUST01680,Discount-Sensitive / Needs Nurturing,313,0,0
+CUST01681,Champions,333,0,10
+CUST01682,Dormant / Lost,142,0,49
+CUST01683,Champions,334,0,7
+CUST01684,Champions,333,0,8
+CUST01685,Dormant / Lost,143,0,49
+CUST01686,Dormant / Lost,111,0,38
+CUST01687,Dormant / Lost,243,0,24
+CUST01688,Dormant / Lost,134,0,26
+CUST01689,Champions,333,0,7
+CUST01690,At-Risk (High Friction),234,1,10
+CUST01691,Dormant / Lost,211,1,17
+CUST01692,Dormant / Lost,144,0,27
+CUST01693,Discount-Sensitive / Needs Nurturing,311,0,5
+CUST01694,Discount-Sensitive / Needs Nurturing,311,0,2
+CUST01695,Loyal Customers,232,0,2
+CUST01696,Dormant / Lost,222,0,16
+CUST01697,Champions,333,0,14
+CUST01698,At-Risk (High Friction),244,1,0
+CUST01699,Dormant / Lost,143,0,60
+CUST01700,Champions,433,0,22
+CUST01701,Discount-Sensitive / Needs Nurturing,411,0,16
+CUST01702,Dormant / Lost,133,0,31
+CUST01703,Discount-Sensitive / Needs Nurturing,423,0,4
+CUST01704,Discount-Sensitive / Needs Nurturing,311,0,24
+CUST01705,At-Risk (High Friction),332,1,0
+CUST01706,At-Risk (High Friction),444,1,0
+CUST01707,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01708,Loyal Customers,432,0,0
+CUST01709,Dormant / Lost,132,0,26
+CUST01710,At-Risk (High Friction),332,1,0
+CUST01711,Dormant / Lost,233,0,27
+CUST01712,Discount-Sensitive / Needs Nurturing,411,1,23
+CUST01713,At-Risk (High Friction),344,1,10
+CUST01714,Dormant / Lost,144,0,36
+CUST01715,Dormant / Lost,233,0,35
+CUST01716,At-Risk (High Friction),333,1,6
+CUST01717,Loyal Customers,244,0,12
+CUST01718,Dormant / Lost,144,0,19
+CUST01719,Dormant / Lost,133,0,20
+CUST01720,At-Risk (High Friction),432,1,3
+CUST01721,Discount-Sensitive / Needs Nurturing,311,0,19
+CUST01722,Discount-Sensitive / Needs Nurturing,311,0,9
+CUST01723,At-Risk (High Friction),444,1,7
+CUST01724,Discount-Sensitive / Needs Nurturing,322,0,14
+CUST01725,Discount-Sensitive / Needs Nurturing,311,1,20
+CUST01726,Discount-Sensitive / Needs Nurturing,412,0,4
+CUST01727,Loyal Customers,432,0,1
+CUST01728,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01729,At-Risk (High Friction),423,2,0
+CUST01730,Dormant / Lost,244,0,15
+CUST01731,Dormant / Lost,233,0,15
+CUST01732,At-Risk (High Friction),444,1,4
+CUST01733,Dormant / Lost,233,0,18
+CUST01734,Dormant / Lost,144,0,39
+CUST01735,Discount-Sensitive / Needs Nurturing,322,0,4
+CUST01736,At-Risk (High Friction),433,2,13
+CUST01737,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST01738,Champions,333,0,6
+CUST01739,Discount-Sensitive / Needs Nurturing,211,0,7
+CUST01740,Discount-Sensitive / Needs Nurturing,411,0,5
+CUST01741,Champions,344,0,0
+CUST01742,Dormant / Lost,144,0,34
+CUST01743,At-Risk (High Friction),232,1,14
+CUST01744,Dormant / Lost,212,0,19
+CUST01745,Dormant / Lost,121,0,45
+CUST01746,Dormant / Lost,133,0,48
+CUST01747,Discount-Sensitive / Needs Nurturing,412,0,5
+CUST01748,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST01749,Dormant / Lost,122,0,36
+CUST01750,Dormant / Lost,111,0,39
+CUST01751,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST01752,Dormant / Lost,111,0,26
+CUST01753,Discount-Sensitive / Needs Nurturing,321,0,6
+CUST01754,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST01755,Dormant / Lost,144,0,29
+CUST01756,Loyal Customers,244,0,8
+CUST01757,Dormant / Lost,122,0,40
+CUST01758,Discount-Sensitive / Needs Nurturing,211,0,10
+CUST01759,Dormant / Lost,222,0,21
+CUST01760,Loyal Customers,244,0,5
+CUST01761,Dormant / Lost,244,0,21
+CUST01762,Champions,344,0,16
+CUST01763,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01764,At-Risk (High Friction),332,1,3
+CUST01765,Dormant / Lost,122,0,51
+CUST01766,Dormant / Lost,111,0,36
+CUST01767,Dormant / Lost,132,0,33
+CUST01768,Dormant / Lost,244,0,28
+CUST01769,Champions,344,0,11
+CUST01770,At-Risk (High Friction),332,2,4
+CUST01771,Champions,333,0,0
+CUST01772,Dormant / Lost,122,0,53
+CUST01773,Dormant / Lost,144,0,41
+CUST01774,Dormant / Lost,144,0,22
+CUST01775,At-Risk (High Friction),322,1,14
+CUST01776,Discount-Sensitive / Needs Nurturing,223,0,12
+CUST01777,Dormant / Lost,143,0,44
+CUST01778,Dormant / Lost,211,0,17
+CUST01779,Dormant / Lost,133,0,37
+CUST01780,At-Risk (High Friction),433,1,0
+CUST01781,Dormant / Lost,112,0,53
+CUST01782,Dormant / Lost,144,0,31
+CUST01783,Champions,433,0,0
+CUST01784,Dormant / Lost,233,0,20
+CUST01785,Discount-Sensitive / Needs Nurturing,412,0,6
+CUST01786,Champions,444,0,9
+CUST01787,Dormant / Lost,212,0,16
+CUST01788,At-Risk (High Friction),343,1,0
+CUST01789,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01790,Loyal Customers,332,0,12
+CUST01791,Discount-Sensitive / Needs Nurturing,221,0,12
+CUST01792,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01793,At-Risk (High Friction),334,1,15
+CUST01794,Discount-Sensitive / Needs Nurturing,322,0,0
+CUST01795,At-Risk (High Friction),212,1,12
+CUST01796,Discount-Sensitive / Needs Nurturing,311,0,8
+CUST01797,Dormant / Lost,212,0,31
+CUST01798,Loyal Customers,234,0,2
+CUST01799,Discount-Sensitive / Needs Nurturing,211,1,12
+CUST01800,Dormant / Lost,211,0,25
+CUST01801,Discount-Sensitive / Needs Nurturing,411,1,15
+CUST01802,Loyal Customers,132,0,14
+CUST01803,Dormant / Lost,233,0,15
+CUST01804,Dormant / Lost,132,0,42
+CUST01805,Discount-Sensitive / Needs Nurturing,311,0,23
+CUST01806,Discount-Sensitive / Needs Nurturing,311,0,1
+CUST01807,Dormant / Lost,233,0,18
+CUST01808,Champions,444,0,2
+CUST01809,Champions,344,0,8
+CUST01810,Discount-Sensitive / Needs Nurturing,311,0,25
+CUST01811,At-Risk (High Friction),233,1,22
+CUST01812,Champions,433,0,0
+CUST01813,At-Risk (High Friction),444,1,0
+CUST01814,Discount-Sensitive / Needs Nurturing,311,1,6
+CUST01815,Discount-Sensitive / Needs Nurturing,411,0,8
+CUST01816,Dormant / Lost,111,0,45
+CUST01817,Dormant / Lost,144,0,30
+CUST01818,Dormant / Lost,143,0,38
+CUST01819,At-Risk (High Friction),222,1,19
+CUST01820,Champions,444,0,16
+CUST01821,Champions,344,0,25
+CUST01822,At-Risk (High Friction),323,1,11
+CUST01823,Champions,334,0,0
+CUST01824,Dormant / Lost,144,0,37
+CUST01825,Discount-Sensitive / Needs Nurturing,411,1,0
+CUST01826,Champions,343,0,15
+CUST01827,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01828,Dormant / Lost,232,0,16
+CUST01829,Dormant / Lost,244,0,17
+CUST01830,At-Risk (High Friction),333,1,4
+CUST01831,Discount-Sensitive / Needs Nurturing,411,1,3
+CUST01832,Dormant / Lost,244,0,30
+CUST01833,Champions,344,0,7
+CUST01834,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01835,Dormant / Lost,111,0,20
+CUST01836,Dormant / Lost,244,0,19
+CUST01837,Discount-Sensitive / Needs Nurturing,211,0,9
+CUST01838,Discount-Sensitive / Needs Nurturing,321,0,16
+CUST01839,Loyal Customers,432,0,0
+CUST01840,Loyal Customers,232,0,9
+CUST01841,Champions,443,0,14
+CUST01842,Dormant / Lost,112,0,31
+CUST01843,Discount-Sensitive / Needs Nurturing,423,0,3
+CUST01844,Dormant / Lost,244,0,18
+CUST01845,Dormant / Lost,111,0,53
+CUST01846,Loyal Customers,244,0,10
+CUST01847,Discount-Sensitive / Needs Nurturing,412,0,1
+CUST01848,Champions,444,0,1
+CUST01849,Discount-Sensitive / Needs Nurturing,311,0,12
+CUST01850,Loyal Customers,332,0,7
+CUST01851,Dormant / Lost,111,0,60
+CUST01852,Discount-Sensitive / Needs Nurturing,311,1,0
+CUST01853,Dormant / Lost,144,0,27
+CUST01854,Dormant / Lost,122,0,19
+CUST01855,At-Risk (High Friction),233,1,5
+CUST01856,Dormant / Lost,132,0,44
+CUST01857,Loyal Customers,244,0,7
+CUST01858,Discount-Sensitive / Needs Nurturing,411,1,4
+CUST01859,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST01860,Discount-Sensitive / Needs Nurturing,421,2,19
+CUST01861,Champions,433,0,20
+CUST01862,Champions,433,0,17
+CUST01863,Dormant / Lost,111,0,47
+CUST01864,Dormant / Lost,111,0,44
+CUST01865,At-Risk (High Friction),332,1,13
+CUST01866,Discount-Sensitive / Needs Nurturing,211,1,0
+CUST01867,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01868,Dormant / Lost,234,0,15
+CUST01869,Champions,344,0,17
+CUST01870,Loyal Customers,234,0,7
+CUST01871,Dormant / Lost,212,0,30
+CUST01872,At-Risk (High Friction),344,1,4
+CUST01873,Champions,443,0,0
+CUST01874,Discount-Sensitive / Needs Nurturing,311,0,16
+CUST01875,Loyal Customers,243,0,13
+CUST01876,Dormant / Lost,144,0,27
+CUST01877,At-Risk (High Friction),333,1,0
+CUST01878,Discount-Sensitive / Needs Nurturing,411,0,6
+CUST01879,Discount-Sensitive / Needs Nurturing,411,1,4
+CUST01880,Dormant / Lost,132,0,50
+CUST01881,At-Risk (High Friction),443,1,6
+CUST01882,Dormant / Lost,122,0,41
+CUST01883,At-Risk (High Friction),433,1,0
+CUST01884,Dormant / Lost,133,0,51
+CUST01885,Champions,443,0,3
+CUST01886,Dormant / Lost,221,0,23
+CUST01887,Dormant / Lost,243,0,30
+CUST01888,Champions,343,0,3
+CUST01889,Dormant / Lost,222,0,20
+CUST01890,Dormant / Lost,111,0,40
+CUST01891,Dormant / Lost,124,0,30
+CUST01892,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST01893,Champions,333,0,4
+CUST01894,Dormant / Lost,133,0,23
+CUST01895,Dormant / Lost,112,0,60
+CUST01896,Dormant / Lost,211,0,23
+CUST01897,Champions,344,0,0
+CUST01898,Dormant / Lost,111,0,50
+CUST01899,At-Risk (High Friction),322,1,7
+CUST01900,Loyal Customers,244,0,0
+CUST01901,Dormant / Lost,133,0,32
+CUST01902,Discount-Sensitive / Needs Nurturing,321,0,19
+CUST01903,Champions,444,0,0
+CUST01904,At-Risk (High Friction),333,1,3
+CUST01905,At-Risk (High Friction),433,1,1
+CUST01906,Dormant / Lost,211,0,28
+CUST01907,Champions,343,0,24
+CUST01908,Dormant / Lost,132,0,49
+CUST01909,Discount-Sensitive / Needs Nurturing,311,0,5
+CUST01910,Dormant / Lost,143,0,40
+CUST01911,At-Risk (High Friction),344,1,9
+CUST01912,Loyal Customers,332,0,10
+CUST01913,Discount-Sensitive / Needs Nurturing,211,0,6
+CUST01914,Dormant / Lost,244,0,15
+CUST01915,Dormant / Lost,133,0,57
+CUST01916,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST01917,Dormant / Lost,122,0,37
+CUST01918,Dormant / Lost,134,0,39
+CUST01919,Discount-Sensitive / Needs Nurturing,311,0,6
+CUST01920,Dormant / Lost,133,0,48
+CUST01921,Dormant / Lost,233,0,20
+CUST01922,Champions,333,0,9
+CUST01923,Dormant / Lost,132,0,35
+CUST01924,Discount-Sensitive / Needs Nurturing,311,0,6
+CUST01925,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01926,Dormant / Lost,111,0,18
+CUST01927,Dormant / Lost,133,0,25
+CUST01928,Loyal Customers,432,0,11
+CUST01929,Dormant / Lost,121,0,29
+CUST01930,Discount-Sensitive / Needs Nurturing,422,0,12
+CUST01931,Discount-Sensitive / Needs Nurturing,422,0,6
+CUST01932,Discount-Sensitive / Needs Nurturing,412,0,2
+CUST01933,Champions,343,0,0
+CUST01934,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01935,Discount-Sensitive / Needs Nurturing,311,0,5
+CUST01936,Discount-Sensitive / Needs Nurturing,311,0,0
+CUST01937,Dormant / Lost,211,0,27
+CUST01938,Loyal Customers,332,0,0
+CUST01939,Champions,333,0,15
+CUST01940,Champions,444,0,14
+CUST01941,At-Risk (High Friction),344,1,14
+CUST01942,Dormant / Lost,111,0,41
+CUST01943,Champions,334,0,23
+CUST01944,Champions,444,0,4
+CUST01945,Dormant / Lost,211,0,24
+CUST01946,Loyal Customers,232,0,10
+CUST01947,Dormant / Lost,244,0,20
+CUST01948,Dormant / Lost,122,0,47
+CUST01949,Dormant / Lost,144,0,31
+CUST01950,Dormant / Lost,132,0,32
+CUST01951,Dormant / Lost,233,0,46
+CUST01952,Dormant / Lost,121,0,59
+CUST01953,Dormant / Lost,111,0,38
+CUST01954,Champions,344,0,12
+CUST01955,At-Risk (High Friction),443,1,2
+CUST01956,Discount-Sensitive / Needs Nurturing,211,0,2
+CUST01957,Dormant / Lost,133,0,50
+CUST01958,Dormant / Lost,243,0,20
+CUST01959,Discount-Sensitive / Needs Nurturing,411,0,2
+CUST01960,Discount-Sensitive / Needs Nurturing,412,0,3
+CUST01961,Dormant / Lost,233,0,16
+CUST01962,Dormant / Lost,144,0,23
+CUST01963,Dormant / Lost,211,0,30
+CUST01964,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST01965,Dormant / Lost,122,0,39
+CUST01966,Champions,344,0,16
+CUST01967,At-Risk (High Friction),332,1,2
+CUST01968,At-Risk (High Friction),312,1,3
+CUST01969,At-Risk (High Friction),222,1,23
+CUST01970,Dormant / Lost,232,0,17
+CUST01971,At-Risk (High Friction),423,1,6
+CUST01972,Champions,444,0,0
+CUST01973,Dormant / Lost,233,0,23
+CUST01974,At-Risk (High Friction),343,1,2
+CUST01975,Champions,343,0,6
+CUST01976,At-Risk (High Friction),244,1,25
+CUST01977,At-Risk (High Friction),222,1,8
+CUST01978,Dormant / Lost,144,0,27
+CUST01979,Discount-Sensitive / Needs Nurturing,311,0,7
+CUST01980,Champions,444,0,3
+CUST01981,Loyal Customers,234,0,12
+CUST01982,At-Risk (High Friction),344,1,11
+CUST01983,Loyal Customers,232,0,13
+CUST01984,At-Risk (High Friction),444,2,9
+CUST01985,Discount-Sensitive / Needs Nurturing,212,0,12
+CUST01986,Champions,444,0,1
+CUST01987,Dormant / Lost,211,0,27
+CUST01988,Discount-Sensitive / Needs Nurturing,311,0,3
+CUST01989,Loyal Customers,232,0,10
+CUST01990,Champions,334,0,7
+CUST01991,At-Risk (High Friction),344,1,13
+CUST01992,Discount-Sensitive / Needs Nurturing,312,0,16
+CUST01993,At-Risk (High Friction),443,1,7
+CUST01994,Loyal Customers,244,0,11
+CUST01995,Dormant / Lost,143,0,24
+CUST01996,Dormant / Lost,122,0,51
+CUST01997,Discount-Sensitive / Needs Nurturing,423,0,4
+CUST01998,At-Risk (High Friction),444,1,0
+CUST01999,Discount-Sensitive / Needs Nurturing,221,0,14
+CUST02000,Dormant / Lost,244,0,18
+CUST02001,Discount-Sensitive / Needs Nurturing,411,0,2
+CUST02002,Champions,344,0,0
+CUST02003,Dormant / Lost,122,0,30
+CUST02004,Discount-Sensitive / Needs Nurturing,412,0,6
+CUST02005,Champions,443,0,0
+CUST02006,Discount-Sensitive / Needs Nurturing,212,0,12
+CUST02007,Dormant / Lost,144,0,33
+CUST02008,Dormant / Lost,134,0,39
+CUST02009,At-Risk (High Friction),333,1,0
+CUST02010,Dormant / Lost,224,0,24
+CUST02011,Dormant / Lost,134,0,27
+CUST02012,Discount-Sensitive / Needs Nurturing,411,1,2
+CUST02013,Discount-Sensitive / Needs Nurturing,411,0,18
+CUST02014,Discount-Sensitive / Needs Nurturing,311,0,4
+CUST02015,Dormant / Lost,134,0,47
+CUST02016,Discount-Sensitive / Needs Nurturing,411,0,4
+CUST02017,Dormant / Lost,222,0,20
+CUST02018,Discount-Sensitive / Needs Nurturing,311,1,13
+CUST02019,At-Risk (High Friction),344,1,14
+CUST02020,Champions,333,0,8
+CUST02021,At-Risk (High Friction),433,1,0
+CUST02022,Discount-Sensitive / Needs Nurturing,311,1,4
+CUST02023,Discount-Sensitive / Needs Nurturing,311,0,10
+CUST02024,Champions,444,0,6
+CUST02025,Champions,344,0,1
+CUST02026,Champions,344,0,3
+CUST02027,Champions,433,0,0
+CUST02028,Dormant / Lost,222,0,25
+CUST02029,At-Risk (High Friction),232,1,9
+CUST02030,Champions,443,0,0
+CUST02031,Dormant / Lost,121,0,35
+CUST02032,Dormant / Lost,122,0,60
+CUST02033,Dormant / Lost,233,0,25
+CUST02034,Discount-Sensitive / Needs Nurturing,411,0,4
+CUST02035,Dormant / Lost,233,0,23
+CUST02036,Champions,344,0,5
+CUST02037,At-Risk (High Friction),422,1,2
+CUST02038,Dormant / Lost,132,0,57
+CUST02039,Dormant / Lost,132,0,18
+CUST02040,Discount-Sensitive / Needs Nurturing,411,0,11
+CUST02041,At-Risk (High Friction),444,1,14
+CUST02042,At-Risk (High Friction),233,1,0
+CUST02043,Discount-Sensitive / Needs Nurturing,411,0,8
+CUST02044,Champions,444,0,0
+CUST02045,Dormant / Lost,211,0,31
+CUST02046,Dormant / Lost,144,0,52
+CUST02047,Champions,344,0,16
+CUST02048,Dormant / Lost,111,0,26
+CUST02049,Dormant / Lost,244,0,21
+CUST02050,At-Risk (High Friction),422,1,0
+CUST02051,At-Risk (High Friction),233,1,23
+CUST02052,Champions,334,0,12
+CUST02053,Discount-Sensitive / Needs Nurturing,322,0,0
+CUST02054,Champions,344,0,5
+CUST02055,Loyal Customers,243,0,13
+CUST02056,Dormant / Lost,122,0,35
+CUST02057,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02058,Discount-Sensitive / Needs Nurturing,412,0,0
+CUST02059,At-Risk (High Friction),333,1,7
+CUST02060,At-Risk (High Friction),422,2,6
+CUST02061,Loyal Customers,243,0,13
+CUST02062,Dormant / Lost,134,0,22
+CUST02063,At-Risk (High Friction),332,1,19
+CUST02064,At-Risk (High Friction),233,1,0
+CUST02065,Dormant / Lost,143,0,37
+CUST02066,Discount-Sensitive / Needs Nurturing,311,1,5
+CUST02067,At-Risk (High Friction),344,1,9
+CUST02068,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02069,Dormant / Lost,111,0,57
+CUST02070,Dormant / Lost,211,1,32
+CUST02071,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST02072,Champions,344,0,1
+CUST02073,Discount-Sensitive / Needs Nurturing,311,0,3
+CUST02074,Discount-Sensitive / Needs Nurturing,312,0,0
+CUST02075,Dormant / Lost,143,0,59
+CUST02076,Dormant / Lost,133,0,35
+CUST02077,Dormant / Lost,243,0,27
+CUST02078,Champions,344,0,12
+CUST02079,At-Risk (High Friction),444,1,6
+CUST02080,Dormant / Lost,133,0,37
+CUST02081,Dormant / Lost,144,0,45
+CUST02082,Dormant / Lost,222,0,39
+CUST02083,Discount-Sensitive / Needs Nurturing,322,0,19
+CUST02084,Dormant / Lost,111,0,41
+CUST02085,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST02086,Discount-Sensitive / Needs Nurturing,322,0,1
+CUST02087,Discount-Sensitive / Needs Nurturing,411,0,0
+CUST02088,At-Risk (High Friction),332,1,11
+CUST02089,Discount-Sensitive / Needs Nurturing,421,0,8
+CUST02090,Discount-Sensitive / Needs Nurturing,221,1,6
+CUST02091,Discount-Sensitive / Needs Nurturing,421,0,4
+CUST02092,Dormant / Lost,133,0,31
+CUST02093,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02094,Dormant / Lost,222,0,33
+CUST02095,Dormant / Lost,122,0,29
+CUST02096,Champions,433,0,0
+CUST02097,Champions,333,0,3
+CUST02098,Dormant / Lost,121,0,32
+CUST02099,Dormant / Lost,233,0,25
+CUST02100,Champions,444,0,17
+CUST02101,At-Risk (High Friction),444,1,0
+CUST02102,Champions,444,0,10
+CUST02103,At-Risk (High Friction),322,1,0
+CUST02104,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02105,Champions,433,0,0
+CUST02106,At-Risk (High Friction),344,1,14
+CUST02107,Dormant / Lost,243,0,30
+CUST02108,At-Risk (High Friction),433,2,3
+CUST02109,Champions,444,0,7
+CUST02110,Discount-Sensitive / Needs Nurturing,322,0,13
+CUST02111,Dormant / Lost,122,0,34
+CUST02112,Dormant / Lost,132,0,60
+CUST02113,Dormant / Lost,123,0,37
+CUST02114,Dormant / Lost,221,0,22
+CUST02115,Dormant / Lost,121,0,50
+CUST02116,Dormant / Lost,122,0,28
+CUST02117,Dormant / Lost,233,0,18
+CUST02118,Dormant / Lost,244,0,19
+CUST02119,At-Risk (High Friction),333,1,0
+CUST02120,Champions,344,0,1
+CUST02121,Discount-Sensitive / Needs Nurturing,421,0,1
+CUST02122,Dormant / Lost,121,0,45
+CUST02123,Dormant / Lost,221,0,17
+CUST02124,Discount-Sensitive / Needs Nurturing,322,0,6
+CUST02125,Dormant / Lost,121,0,30
+CUST02126,Dormant / Lost,121,0,44
+CUST02127,Dormant / Lost,122,0,38
+CUST02128,Discount-Sensitive / Needs Nurturing,322,0,3
+CUST02129,Dormant / Lost,221,0,18
+CUST02130,At-Risk (High Friction),232,1,9
+CUST02131,Dormant / Lost,233,0,29
+CUST02132,Discount-Sensitive / Needs Nurturing,421,0,5
+CUST02133,Champions,334,0,8
+CUST02134,Dormant / Lost,133,0,44
+CUST02135,At-Risk (High Friction),322,1,13
+CUST02136,Loyal Customers,234,0,9
+CUST02137,Champions,333,0,7
+CUST02138,Dormant / Lost,121,0,36
+CUST02139,Discount-Sensitive / Needs Nurturing,321,0,7
+CUST02140,Champions,344,0,0
+CUST02141,Discount-Sensitive / Needs Nurturing,223,0,11
+CUST02142,Dormant / Lost,222,0,25
+CUST02143,Discount-Sensitive / Needs Nurturing,322,0,13
+CUST02144,Dormant / Lost,122,0,40
+CUST02145,Dormant / Lost,244,0,23
+CUST02146,Dormant / Lost,221,0,27
+CUST02147,Dormant / Lost,222,0,36
+CUST02148,Dormant / Lost,121,0,31
+CUST02149,Discount-Sensitive / Needs Nurturing,323,0,7
+CUST02150,Dormant / Lost,133,0,55
+CUST02151,At-Risk (High Friction),333,1,10
+CUST02152,Dormant / Lost,233,0,28
+CUST02153,At-Risk (High Friction),244,1,12
+CUST02154,Dormant / Lost,244,0,24
+CUST02155,Dormant / Lost,121,0,45
+CUST02156,Dormant / Lost,122,0,40
+CUST02157,Discount-Sensitive / Needs Nurturing,321,0,12
+CUST02158,Loyal Customers,244,0,0
+CUST02159,Loyal Customers,432,0,10
+CUST02160,At-Risk (High Friction),422,1,0
+CUST02161,Dormant / Lost,133,0,41
+CUST02162,Champions,443,0,0
+CUST02163,Dormant / Lost,232,0,46
+CUST02164,Discount-Sensitive / Needs Nurturing,321,1,3
+CUST02165,Discount-Sensitive / Needs Nurturing,321,0,0
+CUST02166,At-Risk (High Friction),422,1,5
+CUST02167,Champions,344,0,24
+CUST02168,Dormant / Lost,133,0,30
+CUST02169,Dormant / Lost,233,0,16
+CUST02170,Dormant / Lost,144,0,25
+CUST02171,Discount-Sensitive / Needs Nurturing,222,0,11
+CUST02172,At-Risk (High Friction),444,1,0
+CUST02173,At-Risk (High Friction),423,1,13
+CUST02174,Dormant / Lost,143,0,30
+CUST02175,Champions,344,0,6
+CUST02176,Discount-Sensitive / Needs Nurturing,222,0,14
+CUST02177,Dormant / Lost,121,0,42
+CUST02178,At-Risk (High Friction),333,1,11
+CUST02179,Discount-Sensitive / Needs Nurturing,421,1,0
+CUST02180,Dormant / Lost,233,0,20
+CUST02181,Discount-Sensitive / Needs Nurturing,421,0,11
+CUST02182,At-Risk (High Friction),222,1,7
+CUST02183,Discount-Sensitive / Needs Nurturing,323,0,0
+CUST02184,Dormant / Lost,222,0,22
+CUST02185,Dormant / Lost,143,0,44
+CUST02186,Dormant / Lost,243,0,26
+CUST02187,Dormant / Lost,122,0,40
+CUST02188,Dormant / Lost,221,0,25
+CUST02189,Dormant / Lost,233,0,17
+CUST02190,Dormant / Lost,233,0,17
+CUST02191,Loyal Customers,133,0,13
+CUST02192,Discount-Sensitive / Needs Nurturing,421,0,17
+CUST02193,Discount-Sensitive / Needs Nurturing,421,0,4
+CUST02194,Loyal Customers,244,0,12
+CUST02195,Dormant / Lost,244,0,26
+CUST02196,Dormant / Lost,121,0,38
+CUST02197,Discount-Sensitive / Needs Nurturing,421,0,10
+CUST02198,Dormant / Lost,233,0,28
+CUST02199,At-Risk (High Friction),233,1,16
+CUST02200,Loyal Customers,432,0,9
+CUST02201,Dormant / Lost,244,0,33
+CUST02202,Champions,443,0,0
+CUST02203,Loyal Customers,332,0,2
+CUST02204,Dormant / Lost,121,0,46
+CUST02205,Dormant / Lost,123,0,43
+CUST02206,Dormant / Lost,122,0,45
+CUST02207,At-Risk (High Friction),344,1,9
+CUST02208,Dormant / Lost,244,0,35
+CUST02209,Loyal Customers,432,0,0
+CUST02210,Dormant / Lost,122,0,23
+CUST02211,Champions,444,0,0
+CUST02212,Discount-Sensitive / Needs Nurturing,321,0,16
+CUST02213,At-Risk (High Friction),332,1,9
+CUST02214,Dormant / Lost,144,0,22
+CUST02215,Discount-Sensitive / Needs Nurturing,321,1,4
+CUST02216,At-Risk (High Friction),233,1,16
+CUST02217,Discount-Sensitive / Needs Nurturing,321,0,0
+CUST02218,Champions,344,0,0
+CUST02219,Discount-Sensitive / Needs Nurturing,321,0,2
+CUST02220,Discount-Sensitive / Needs Nurturing,221,0,7
+CUST02221,Discount-Sensitive / Needs Nurturing,321,0,19
+CUST02222,Discount-Sensitive / Needs Nurturing,221,1,5
+CUST02223,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02224,Dormant / Lost,132,0,42
+CUST02225,Dormant / Lost,143,0,45
+CUST02226,At-Risk (High Friction),344,1,10
+CUST02227,At-Risk (High Friction),333,1,14
+CUST02228,At-Risk (High Friction),233,1,3
+CUST02229,Dormant / Lost,233,0,19
+CUST02230,Discount-Sensitive / Needs Nurturing,421,0,4
+CUST02231,Loyal Customers,232,0,14
+CUST02232,Discount-Sensitive / Needs Nurturing,421,0,2
+CUST02233,Dormant / Lost,221,0,29
+CUST02234,Dormant / Lost,121,0,35
+CUST02235,Discount-Sensitive / Needs Nurturing,321,0,6
+CUST02236,Dormant / Lost,122,0,27
+CUST02237,Champions,344,0,0
+CUST02238,At-Risk (High Friction),344,1,4
+CUST02239,Discount-Sensitive / Needs Nurturing,321,0,19
+CUST02240,Discount-Sensitive / Needs Nurturing,423,0,4
+CUST02241,Dormant / Lost,233,0,31
+CUST02242,Dormant / Lost,133,0,29
+CUST02243,Dormant / Lost,133,0,31
+CUST02244,Champions,433,0,0
+CUST02245,Dormant / Lost,244,0,29
+CUST02246,Dormant / Lost,132,0,30
+CUST02247,Discount-Sensitive / Needs Nurturing,321,0,4
+CUST02248,Dormant / Lost,222,0,17
+CUST02249,At-Risk (High Friction),232,1,28
+CUST02250,At-Risk (High Friction),443,2,18
+CUST02251,Dormant / Lost,122,0,22
+CUST02252,Champions,333,0,16
+CUST02253,Dormant / Lost,244,0,15
+CUST02254,Discount-Sensitive / Needs Nurturing,221,1,9
+CUST02255,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02256,Loyal Customers,332,0,10
+CUST02257,At-Risk (High Friction),344,1,2
+CUST02258,Dormant / Lost,133,0,39
+CUST02259,Discount-Sensitive / Needs Nurturing,321,0,8
+CUST02260,Dormant / Lost,233,0,15
+CUST02261,Champions,333,0,17
+CUST02262,Dormant / Lost,233,0,30
+CUST02263,Dormant / Lost,221,0,31
+CUST02264,At-Risk (High Friction),333,1,9
+CUST02265,Discount-Sensitive / Needs Nurturing,321,0,0
+CUST02266,Discount-Sensitive / Needs Nurturing,421,0,13
+CUST02267,Dormant / Lost,123,0,35
+CUST02268,Dormant / Lost,122,0,26
+CUST02269,At-Risk (High Friction),434,1,25
+CUST02270,Loyal Customers,244,0,13
+CUST02271,Dormant / Lost,222,0,27
+CUST02272,At-Risk (High Friction),344,2,2
+CUST02273,Dormant / Lost,122,0,39
+CUST02274,Discount-Sensitive / Needs Nurturing,221,1,7
+CUST02275,Loyal Customers,432,0,0
+CUST02276,Dormant / Lost,123,0,50
+CUST02277,Dormant / Lost,123,0,49
+CUST02278,Dormant / Lost,221,0,28
+CUST02279,Champions,433,0,10
+CUST02280,Dormant / Lost,122,0,32
+CUST02281,Dormant / Lost,222,0,28
+CUST02282,Discount-Sensitive / Needs Nurturing,421,1,10
+CUST02283,Dormant / Lost,132,0,26
+CUST02284,At-Risk (High Friction),343,1,6
+CUST02285,Discount-Sensitive / Needs Nurturing,421,1,31
+CUST02286,Dormant / Lost,123,0,58
+CUST02287,Loyal Customers,244,0,12
+CUST02288,Champions,344,0,21
+CUST02289,Loyal Customers,234,0,6
+CUST02290,At-Risk (High Friction),244,1,7
+CUST02291,Dormant / Lost,144,0,31
+CUST02292,At-Risk (High Friction),433,1,4
+CUST02293,Dormant / Lost,134,0,44
+CUST02294,Discount-Sensitive / Needs Nurturing,421,1,7
+CUST02295,At-Risk (High Friction),422,1,0
+CUST02296,At-Risk (High Friction),243,1,3
+CUST02297,Discount-Sensitive / Needs Nurturing,321,0,1
+CUST02298,Dormant / Lost,244,0,36
+CUST02299,Dormant / Lost,222,0,19
+CUST02300,Dormant / Lost,233,0,29
+CUST02301,Dormant / Lost,232,0,35
+CUST02302,Dormant / Lost,232,0,28
+CUST02303,Discount-Sensitive / Needs Nurturing,421,1,0
+CUST02304,Champions,343,0,14
+CUST02305,Champions,344,0,1
+CUST02306,At-Risk (High Friction),223,1,9
+CUST02307,Discount-Sensitive / Needs Nurturing,422,0,13
+CUST02308,Dormant / Lost,233,0,22
+CUST02309,Dormant / Lost,121,0,60
+CUST02310,At-Risk (High Friction),444,1,1
+CUST02311,Dormant / Lost,143,0,38
+CUST02312,Dormant / Lost,144,0,48
+CUST02313,Dormant / Lost,121,0,30
+CUST02314,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02315,At-Risk (High Friction),344,1,22
+CUST02316,Discount-Sensitive / Needs Nurturing,421,0,8
+CUST02317,Champions,444,0,0
+CUST02318,Dormant / Lost,221,0,18
+CUST02319,Discount-Sensitive / Needs Nurturing,322,0,21
+CUST02320,Dormant / Lost,221,0,15
+CUST02321,Dormant / Lost,144,0,18
+CUST02322,Champions,333,0,0
+CUST02323,Dormant / Lost,223,0,15
+CUST02324,Dormant / Lost,133,0,43
+CUST02325,Champions,443,0,0
+CUST02326,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02327,Dormant / Lost,132,0,32
+CUST02328,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02329,Dormant / Lost,244,0,17
+CUST02330,At-Risk (High Friction),244,1,3
+CUST02331,Champions,444,0,0
+CUST02332,Champions,434,0,16
+CUST02333,Discount-Sensitive / Needs Nurturing,421,0,7
+CUST02334,Discount-Sensitive / Needs Nurturing,422,0,1
+CUST02335,Champions,333,0,13
+CUST02336,Discount-Sensitive / Needs Nurturing,221,0,4
+CUST02337,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02338,At-Risk (High Friction),322,1,0
+CUST02339,At-Risk (High Friction),343,2,0
+CUST02340,At-Risk (High Friction),344,1,1
+CUST02341,Discount-Sensitive / Needs Nurturing,321,0,7
+CUST02342,At-Risk (High Friction),322,1,0
+CUST02343,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02344,Discount-Sensitive / Needs Nurturing,421,0,18
+CUST02345,Champions,343,0,9
+CUST02346,At-Risk (High Friction),432,2,0
+CUST02347,Dormant / Lost,222,0,20
+CUST02348,Dormant / Lost,234,0,33
+CUST02349,Loyal Customers,332,0,8
+CUST02350,Dormant / Lost,134,0,21
+CUST02351,Dormant / Lost,122,0,56
+CUST02352,Champions,433,0,15
+CUST02353,Dormant / Lost,143,0,24
+CUST02354,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02355,At-Risk (High Friction),444,1,0
+CUST02356,Discount-Sensitive / Needs Nurturing,322,0,0
+CUST02357,At-Risk (High Friction),344,1,0
+CUST02358,At-Risk (High Friction),233,1,0
+CUST02359,Champions,333,0,2
+CUST02360,Discount-Sensitive / Needs Nurturing,321,0,12
+CUST02361,Discount-Sensitive / Needs Nurturing,321,0,13
+CUST02362,Discount-Sensitive / Needs Nurturing,423,0,12
+CUST02363,Discount-Sensitive / Needs Nurturing,423,0,8
+CUST02364,Dormant / Lost,122,0,31
+CUST02365,Champions,444,0,11
+CUST02366,Dormant / Lost,143,0,34
+CUST02367,At-Risk (High Friction),233,1,15
+CUST02368,Dormant / Lost,134,0,33
+CUST02369,Discount-Sensitive / Needs Nurturing,421,0,0
+CUST02370,Loyal Customers,432,0,0
+CUST02371,At-Risk (High Friction),333,1,12
+CUST02372,Champions,443,0,9
+CUST02373,At-Risk (High Friction),433,1,0
+CUST02374,Dormant / Lost,221,0,20
+CUST02375,Dormant / Lost,221,0,26
+CUST02376,Champions,433,0,0
+CUST02377,Discount-Sensitive / Needs Nurturing,322,0,17
+CUST02378,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02379,Dormant / Lost,221,0,25
+CUST02380,Dormant / Lost,121,0,29
+CUST02381,Discount-Sensitive / Needs Nurturing,421,1,8
+CUST02382,Loyal Customers,244,0,7
+CUST02383,Dormant / Lost,232,0,23
+CUST02384,At-Risk (High Friction),233,1,28
+CUST02385,Discount-Sensitive / Needs Nurturing,321,0,5
+CUST02386,Discount-Sensitive / Needs Nurturing,422,0,0
+CUST02387,Dormant / Lost,221,1,23
+CUST02388,Discount-Sensitive / Needs Nurturing,323,0,9
+CUST02389,Dormant / Lost,232,0,26
+CUST02390,Dormant / Lost,133,0,60
+CUST02391,Discount-Sensitive / Needs Nurturing,321,1,18
+CUST02392,Dormant / Lost,232,0,20
+CUST02393,Dormant / Lost,244,0,29
+CUST02394,Champions,344,0,5
+CUST02395,Dormant / Lost,132,0,60
+CUST02396,Dormant / Lost,221,0,42
+CUST02397,Discount-Sensitive / Needs Nurturing,321,0,25
+CUST02398,Champions,344,0,10
+CUST02399,Dormant / Lost,133,0,60
+CUST02400,Discount-Sensitive / Needs Nurturing,222,0,11
